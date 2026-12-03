@@ -19,19 +19,19 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D48 gesto antes da fala · D50 ordem interna da frase · D51 categoria contra conta · D52 paralelo incompleto · D53 o ausente nomeado · D54 troca de eixo · D55 escopo da pergunta
+D55 escopo da pergunta · D57 contagem · D58 ordem interna da frase · D59 duas verdades simultâneas · D60 inversão de sujeito · D61 destinatário deslocado · D62 categoria contra conta
 
 ## Contagem de movimentos no bloco corrente
-Bloco 3 (Sem 9-12): zerado. Bloqueio 'duas verdades simultâneas' termina na Semana 9 (liberado a partir da Semana 9).
+Bloco 3 (Sem 9-12): contagem 1 · ordem interna 1 · duas verdades 1 · inversão de sujeito 1 · destinatário deslocado 1 · categoria contra conta 1
 
 ## Registros (últimas entradas)
-D50 confronto · D51 contemplação · D52 esperança · D53 consolo · D54 celebração · D55 adoração · D56 gratidão
+D57 confronto · D58 contemplação · D59 confronto · D60 consolo · D61 esperança · D62 lamento · D63 descanso
 
 ## Retomada nomeada
-Bloco 1 gasta. Bloco 2 gasta (D30). Bloco 3 disponível (usar na terça da Semana 9).
-Costuras Sem 8: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
+Bloco 3: retomada nomeada gasta (D58).
+Costuras Sem 9: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 9 terça = retomada nomeada; Sem 10 terça pode ser qualquer das três).
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
@@ -39,18 +39,21 @@ D29 Sl 139:16 olhar datado antes do primeiro dia · D30 Sl 139:14 passiva + "tua
 D36 Jz 6:12,16 nome apoiado na presença (contigo antes de valente) · D37 Jz 6:14 olhar antes da fala, 'esta' força · D38 Is 62:2,4 nome novo da boca do SENHOR; condição x relação · D39 2Co 12:8-9 pedido de remoção, resposta no eixo da graça · D40 Jz 6:15-16 'com que' respondido com 'contigo' · D41 Js 2:12,14 ḥesed entra pela boca de Raabe
 D43 1Sm 16:6-7,1 o profeta erra primeiro; 'rejeito' repete Saul · D44 1Sm 16:13 Espírito fica, profeta vai; sem fala na unção · D45 Lc 7:44 rosto para ela, pergunta para Simão; gestos x categoria · D46 1Jo 3:20 Deus maior que o coração; conhecer tudo como segurança · D47 1Sm 16:11 mesa suspensa até o não contado chegar · D48 Mc 5:29-33 cura já feita; olhava para ver quem
 D50 Ef 1:4-7 adoção antes do perdão na ordem da frase; 'bom prazer' · D51 Ef 1:14 arrabōn: quem dá o sinal é Deus · D52 Gn 11:4-5,9 torre para o céu, Deus desce para ver; nome recebido de fora · D53 Sl 27:10 pai e mãe nomeados, SENHOR recolhe no lugar do abandono · D54 Ef 1:6 aceitos 'no Amado' · D55 Jo 4:20-26 onde/quem: 'Eu sou, o que fala contigo'
+D57 Tg 1:23-25 os dois olham; um saiu, outro persevera · D58 Tg 1:25 bendito 'no' que fizer (esfera do ato) · D59 Ez 33:31-32 cantor de bela voz; gostam e não praticam · D60 Fp 2:12-13 Deus opera o querer e o agir · D61 Tg 1:22 o engano de quem só ouve é contra si mesmo · D62 1Rs 17:9,13,15 viúva nomeada sustentadora; 'faze como disseste'; fez antes do sinal
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
 D36 dizer 'o SENHOR é contigo' ao se pegar no apelido · D40 falar do que faz sem 'só' e sem diminutivo
 D43 olhar foto de infância 1 min e dizer v.7b · D47 não começar refeição sem quem fica de fora
 D50 olhar uma conquista e dizer 'filha eu não conquistei' · D54 entregar algo sem perguntar se ficou bom
+D57 dizer em voz alta algo ouvido e não feito · D61 fazer a primeira parte (até 1h) do que foi dito na segunda
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
 Jz 6:11-16 · Is 62:2-4 · 2Co 12:8-9 · Js 2:1,8-14
 1Sm 16:1-13 · Lc 7:37-46 · 1Jo 3:18-20 · Mc 5:25-34
 Ef 1:3-14 · Gn 11:1-9 · Sl 27:7-10 · Jo 4:16-26
+Tg 1:22-25 · Ez 33:30-33 · Fp 2:12-13 · 1Rs 17:8-16
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -70,6 +73,7 @@ Ef 1:3-14 · Gn 11:1-9 · Sl 27:7-10 · Jo 4:16-26
 - Sem 12 ou 31: Gn 16:8 responde de onde vem, não para onde vai
 - Sem 12: Gn 11:4 x 12:2 nome feito x nome dado
 - Bloco 4 ou Sem 30: Jo 4:17-18 'disseste bem/com verdade'
+- Sem 12: 1Rs 17:12 'Vive o SENHOR Deus teu' x Rt 1:16
 
 ## Progresso
-Semanas 1-8 concluídas (Blocos 1 e 2). Parada Bloco 2 em paradas/. Drive: upload negado pelo classificador - não tentar de novo; manuscrito fica em manuscrito/. Próxima: Semana 9 (Tiago 1:22-25 · viúva de Sarepta 1Rs 17:8-16), Bloco 3 VIVER · Eu faço a primeira coisa.
+Semanas 1-9 concluídas. Próxima: Semana 10 (Lucas 5:1-11 · Débora Jz 4:4-10).

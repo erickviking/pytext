@@ -19,19 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D131 ordem interna da frase · D132 contagem · D134 troca de eixo · D135 o ausente nomeado · D136 categoria contra conta · D137 duas verdades simultâneas · D138 alternativas descartadas · D139 destinatário deslocado
+D138 alternativas descartadas · D139 destinatário deslocado · D141 paralelo incompleto · D142 escopo da pergunta · D143 inversão de sujeito · D144 contagem · D145 ordem interna da frase · D146 duas verdades simultâneas
 
 ## Contagem de movimentos no bloco corrente
-Bloco 5 (Sem 18-21): categoria contra conta 2 · troca de eixo 2 · fala substituída 1 · duas verdades 2 · ausente nomeado 2 · gesto antes da fala 1 · paralelo incompleto 1 · destinatário deslocado 2 · inversão de sujeito 1 · escopo da pergunta 1 · ordem interna 1 · contagem 1 · alternativas descartadas 1
+Bloco 6 (Sem 22-25): nenhum uso ainda. (Bloco 5 fechou com: duas verdades 3 · categoria 2 · troca 2 · ausente 2 · paralelo 2 · destinatário 2 · inversão 2 · escopo 2 · ordem interna 2 · contagem 2 · fala substituída 1 · gesto 1 · alternativas 1 · pergunta reaberta 0)
 
 ## Registros (últimas entradas)
-D134 confronto · D135 contemplação · D136 descanso · D137 consolo · D138 esperança · D139 celebração · D140 gratidão
+D141 esperança · D142 contemplação · D143 adoração · D144 consolo · D145 esperança · D146 celebração · D147 gratidão
+ALERTA: Bloco 5 teve só 2 confrontos em 28 (7%). Bloco 6: 1 confronto por semana em todas as semanas.
 
 ## Retomada nomeada
-Bloco 5: retomada nomeada gasta (D121).
-Costuras Sem 20: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb pergunta reaberta.
+Bloco 6: retomada nomeada disponível (usar na terça da Sem 22).
+Costuras Sem 21: ter pergunta reaberta · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 20 terça = verbo pendurado; Sem 21 terça: retomada sem citar ou pergunta reaberta).
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 21 terça = pergunta reaberta; Sem 22 terça = retomada nomeada).
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
@@ -52,6 +53,7 @@ D113 Ne 6:1-4 convite quando faltam as portas; mesma mensagem 4x, mesma resposta
 D120 Zc 4:6 não por força (חַיִל exército/riqueza) nem violência (כֹּחַ vigor): categoria espírito fora da conta · D121 Zc 4:9 'as mãos de Zorobabel' fundam e completam; prova da palavra numa obra comum · D122 Jo 6:9-11 'que é isto para tantos?' x 'havendo dado graças' pelos cinco enquanto cinco · D123 2Rs 4:2-3 botija + 'vasos não poucos' na mesma instrução; fim = suficiência · D124 Zc 4:7 grito final 'Graça! graça' (a palavra fora da conta) · D125 1Sm 1:12-15 lábios sem voz; Eli julga o gesto antes de ouvir; ela fala depois e come
 D127 Mt 6:2-6 'já receberam' (recibo quitado, passado) x 'te recompensará' (futuro); Pai que está em segredo · D128 Mt 6:3 mão esquerda = plateia interna · D129 1Sm 25:15-16 muro de dia e de noite nomeado por quem foi protegido · D130 Mt 25:37-40 'quando te vimos?' 3x: valor fora do escopo de quem serve · D131 1Rs 7:22 lírios no alto antes de 'assim se acabou' · D132 Rt 2:7 'desde pela manhã até agora, menos um pouco'; lealdade chegou antes
 D134 Lc 16:15 dois tribunais com sentenças invertidas; Deus conhece os corações · D135 Lc 16:14 zombaram (torcer o nariz) em vez de argumentar; narrador nomeia 'amavam o dinheiro' · D136 Pv 15:16-17 o que pesa é o que acompanha o prato (amor/ódio), não o prato · D137 2Co 8:2,12 profunda pobreza + riquezas de generosidade; 'conforme o que se tem' · D138 Lc 16:13 terceira opção (servir aos dois) descartada: 'não podeis' · D139 Mc 12:41-44 'como', não quanto; veredito dito aos discípulos, ela não ouve; v.40 viúvas devoradas
+D141 Mt 13:31-33 paralelo assimétrico: mostarda termina visível (aves), fermento termina invisível ('tudo fermentado') · D142 Mt 13:33 ἐνέκρυψεν 'escondeu'; a mulher sai da frase entre esconder e fermentar · D143 1Co 3:6-7 plantei/regou/deu o crescimento: sujeito da obra é o que não aparece · D144 1Rs 18:43-44 'não há nada' sem discussão; volta sete vezes; nuvem do tamanho de uma mão · D145 Mt 13:32 frase termina nas aves que se aninham: árvore habitada, não admirada · D146 At 16:14 'ela nos ouviu' + 'o Senhor abriu' na mesma frase; 'ela insistiu'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -70,6 +72,7 @@ D113 dizer 'Eu faço uma grande obra; não posso descer' diante de distração �
 D120 dizer 'Não por força, nem por violência' ao medir começo pelo que falta · D124 comemorar um começo pequeno e dizer 'Isso é graça'
 D127 segurar vontade de contar e dizer 'Pai, tu viste' · D131 detalhe invisível com capricho, sem contar
 D134 dizer 'Deus conhece os corações' ao admirar algo só por ser caro/visto · D138 dar algo pequeno em segredo conforme o que tem, dizendo 'Eu sirvo a Deus'
+D141 ao misturar algo na cozinha, dizer 'O que some é o que faz o pão' · D145 fazer pão/plantar semente sem mexer e repartir com alguém de fora
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -88,6 +91,7 @@ Ne 6:1-4,15-16 · 2Co 8:10-11 · Jo 17:1-4 · 2Tm 4:6-8 · Jz 13:8-14
 Zc 4:6-10 · Jo 6:5-11 · 2Rs 4:1-7 · 1Sm 1:9-18
 Mt 6:1-6 · 1Sm 25:14-17 · Mt 25:37-40 · 1Rs 7:21-22 · Rt 2:1-12
 Lc 16:13-15 · Pv 15:16-17 · 2Co 8:1-3,12 · Mc 12:41-44
+Mt 13:31-33 · 1Co 3:5-7 · 1Rs 18:41-45 · At 16:13-15
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -111,4 +115,4 @@ Lc 16:13-15 · Pv 15:16-17 · 2Co 8:1-3,12 · Mc 12:41-44
 - ALERTA Sem 21 (Mt 13:31-33) e Mc 4:26-29 (D74): não repetir 'erva, espiga, grão'.
 
 ## Progresso
-Semanas 1-20 concluídas. Próxima: Semana 21 (Mt 13:31-33 · Lídia At 16:13-15), fim do Bloco 5.
+Semanas 1-21 concluídas (Bloco 5 fechado). Próxima: Semana 22 (Dn 6:6-11 · Dorcas At 9:36-42), início do Bloco 6 VIVER.

@@ -69,7 +69,7 @@ Recursos indicados na prosa: 180 e 190 (D248, D263); Disque 100 e 180 (D250).
 
 ## Decisões tomadas sem consulta (para validar)
 
-- Quatro leituras de sábado cortadas antes do desfecho (Rispa, Ester, Vasti não precisa, a cananeia).
+- Três leituras de sábado cortadas antes do desfecho (Rispa, Ester, a cananeia); Vasti já termina sem restituição.
 - Semana 38 sem confronto.
 - Telefones e canais de denúncia na prosa em três entradas.
 

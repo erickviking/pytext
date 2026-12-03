@@ -18,7 +18,7 @@ def chap(book, ch):
     vs = {}
     for line in open(p):
         m = re.match(r'(\d+) (.*)', line.strip())
-        if m: vs[int(m.group(1))] = m.group(2).strip()
+        if m and len(m.group(2)) > 15 and int(m.group(1)) not in vs: vs[int(m.group(1))] = m.group(2).strip()
     return vs
 b, ch = sys.argv[1], sys.argv[2]
 vs = chap(b, ch)

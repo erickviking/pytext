@@ -19,31 +19,34 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D34 destinatário deslocado · D36 ordem interna da frase · D37 gesto antes da fala · D38 a fala substituída · D39 troca de eixo · D40 escopo da pergunta · D41 categoria contra conta
+D41 categoria contra conta · D43 contagem · D44 o ausente nomeado · D45 destinatário deslocado · D46 inversão de sujeito · D47 pergunta reaberta · D48 gesto antes da fala
 
 ## Contagem de movimentos no bloco corrente
-Bloco 2 (Sem 5-8): contagem 1 · inversão de sujeito 1 · paralelo incompleto 1 · escopo da pergunta 2 · o ausente nomeado 1 · destinatário deslocado 1 · ordem interna 1 · gesto antes da fala 1 · a fala substituída 1 · troca de eixo 1 · categoria contra conta 1
+Bloco 2 (Sem 5-8): contagem 2 · inversão de sujeito 2 · paralelo incompleto 1 · escopo da pergunta 2 · o ausente nomeado 2 · destinatário deslocado 2 · ordem interna 1 · gesto antes da fala 2 · a fala substituída 1 · troca de eixo 1 · categoria contra conta 1 · pergunta reaberta 1 (máx 3 cada)
 
 ## Registros (últimas entradas)
-D36 confronto · D37 contemplação · D38 esperança · D39 consolo · D40 confronto · D41 celebração · D42 adoração
+D43 confronto · D44 contemplação · D45 esperança · D46 consolo · D47 celebração · D48 lamento · D49 descanso
 
 ## Retomada nomeada
 Bloco 1 gasta. Bloco 2 gasta (D30). Bloco 3 disponível.
-Costuras Sem 6: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
-EDICAO aberta: domingo não deve mais listar os personagens da semana (fórmula repetida D28, D35, D42).
+Costuras Sem 7: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex verbo pendurado(!repetido na semana - EDICAO) · sáb retomada sem citar.
+EDICAO: domingo não lista personagens da semana.
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
 D29 Sl 139:16 olhar datado antes do primeiro dia · D30 Sl 139:14 passiva + "tuas obras", valor da autoria · D31 Lc 10:20 antítese assimétrica: nome escrito (passiva) x efeito produzido · D32 Is 49:4-5 "contudo" de honra no versículo do fracasso, "nos olhos do SENHOR" · D33 Sl 139:2-3 inventário de posturas sem trabalho · D34 Gn 16:1-8,13 ninguém fala com Agar até o anjo; ela nomeia Deus
 D36 Jz 6:12,16 nome apoiado na presença (contigo antes de valente) · D37 Jz 6:14 olhar antes da fala, 'esta' força · D38 Is 62:2,4 nome novo da boca do SENHOR; condição x relação · D39 2Co 12:8-9 pedido de remoção, resposta no eixo da graça · D40 Jz 6:15-16 'com que' respondido com 'contigo' · D41 Js 2:12,14 ḥesed entra pela boca de Raabe
+D43 1Sm 16:6-7,1 o profeta erra primeiro; 'rejeito' repete Saul · D44 1Sm 16:13 Espírito fica, profeta vai; sem fala na unção · D45 Lc 7:44 rosto para ela, pergunta para Simão; gestos x categoria · D46 1Jo 3:20 Deus maior que o coração; conhecer tudo como segurança · D47 1Sm 16:11 mesa suspensa até o não contado chegar · D48 Mc 5:29-33 cura já feita; olhava para ver quem
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
 D36 dizer 'o SENHOR é contigo' ao se pegar no apelido · D40 falar do que faz sem 'só' e sem diminutivo
+D43 olhar foto de infância 1 min e dizer v.7b · D47 não começar refeição sem quem fica de fora
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
 Jz 6:11-16 · Is 62:2-4 · 2Co 12:8-9 · Js 2:1,8-14
+1Sm 16:1-13 · Lc 7:37-46 · 1Jo 3:18-20 · Mc 5:25-34
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -63,4 +66,4 @@ Jz 6:11-16 · Is 62:2-4 · 2Co 12:8-9 · Js 2:1,8-14
 - Sem 12 ou 31: Gn 16:8 responde de onde vem, não para onde vai
 
 ## Progresso
-Semanas 1-6 concluídas. Próxima: Semana 7 (1 Samuel 16:1-13 · mulher do fluxo de sangue Mc 5:25-34).
+Semanas 1-7 concluídas. Próxima: Semana 8 (Efésios 1:3-14 · samaritana Jo 4:16-26). FIM DO BLOCO 2 na Semana 8 -> gerar relatório de parada.

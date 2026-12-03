@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D171 troca de eixo · D172 paralelo incompleto · D173 categoria contra conta · D174 gesto antes da fala · D176 o ausente nomeado · D177 contagem · D178 inversão de sujeito · D179 a fala substituída · D180 alternativas descartadas · D181 pergunta reaberta
+D180 alternativas descartadas · D181 pergunta reaberta · D183 ordem interna da frase · D184 escopo da pergunta · D185 troca de eixo · D186 duas verdades simultâneas · D187 categoria contra conta · D188 destinatário deslocado
 
 ## Contagem de movimentos no bloco corrente
-Bloco 7 (Sem 27-30): nenhum uso ainda. (Travessia Sem 26: ausente 1 · contagem 1 · inversão 1 · fala substituída 1 · alternativas 1 · pergunta reaberta 1)
+Bloco 7 (Sem 27-30): ordem interna 1 · escopo 1 · troca de eixo 1 · duas verdades 1 · categoria 1 · destinatário 1
 
 ## Registros (últimas entradas)
-D176 contemplação · D177 confronto · D178 descanso · D179 consolo · D180 esperança · D181 lamento · D182 gratidão
-Acumulado confronto Sem 4-26: 24/159 (15%). Ciclo 3: máx 1 por semana; considerar 0 em semanas de dano sofrido.
+D183 lamento · D184 contemplação · D185 confronto · D186 consolo · D187 descanso · D188 esperança · D189 gratidão
+Ciclo 3: máx 1 confronto por semana; considerar 0 em semanas de dano sofrido (28, 30, 32).
 
 ## Retomada nomeada
-Bloco 7: retomada nomeada disponível (terça da Sem 27).
-Costuras Sem 26: ter pergunta reaberta · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
+Bloco 7: retomada nomeada gasta (D184).
+Costuras Sem 27: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 27 terça = retomada nomeada; Sem 28 terça livre entre as três).
 CICLO 3: ver paradas/parada-travessia-26.md (briefing, alertas de texto, quatro distinções, linha REVISOR em toda entrada).
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -60,6 +60,7 @@ D155 Cl 3:23 'tudo quanto' amplia o escopo; 'para quem?' sai da casa do senhor h
 D162 1Co 9:26 corre/luta definidos pelas formas descartadas (lugar incerto, socos no ar): energia sem alvo · D163 1Co 9:25 atletas já têm domínio próprio por coroa perecível; categoria do prêmio, não conta do esforço · D164 Mc 1:37-38 'Todos te buscam' respondido com 'para isso eu vim'; oração no escuro dá clareza · D165 Fp 3:12 'fui alcançado' antes de 'alcançar'; recomeçar a resposta, não a pertença · D166 Is 40:31 ordem descendente asas/correr/caminhar: promessa mais alta é caminhar · D167 Pv 31:10,13-19 'quem a encontrará?' respondida com verbos e 'mãos'; mão na roca
 D169 1Co 4:2 escopo da exigência do guardião: só 'fiel'; v.5 oculto trazido à luz · D170 1Co 4:4 'não me sinto culpável' + 'nem por isso estou justificado'; três tribunais fechados · D171 Lc 16:12 eixo pouco/muito trocado por alheio/próprio · D172 2Co 4:16 só a renovação tem calendário ('a cada dia'); desgaste sem ritmo · D173 Pv 4:23 coração fora da lista do que se guarda; fonte de onde sai o resto · D174 Rt 4:16 vizinhas falam, Noemi só gesto: colo e ama
 D176 Mt 7:25,27 tempestade igual palavra por palavra; fundamento só nomeado pela chuva · D177 1Co 3:12 seis materiais três e três; os rápidos queimam; 'qual é a obra' · D178 1Co 3:15 sujeito passa da obra queimada para 'o tal se salvará' · D179 Is 54:11 'oprimida, afligida por tempestade, desconsolada' no lugar de 'insensata'; Deus sujeito de 'te fundarei' · D180 1Co 3:11 todos os fundamentos descartados; o único 'já está posto' · D181 At 5:7-8 pergunta reaberta só para Safira ('Dize-me'); resposta é dela
+D183 Gn 39:20-21 prisão inteira primeiro, 'mas o SENHOR foi com José' dentro; capítulo termina preso · D184 Gn 39:22 escopo: 'todos os presos daquela prisão; tudo o que faziam ali'; culpa continua dos outros · D185 Jn 1:8-12 cinco perguntas; identidade primeiro, depois 'por minha causa'; assumir não é se jogar fora · D186 Gn 40:14-15 serve bem e pede 'tira-me desta prisão'; nomeia o dano 'furtado fui' · D187 Ez 18:2-4 provérbio proibido; 'todas as almas são minhas' · D188 Gn 38:25 Tamar envia a prova só ao sogro; 'Olha agora' (הַכֶּר־נָא, eco de 37:32)
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -84,6 +85,7 @@ D155 antes da tarefa mais sem graça, dizer 'Isto também é para ti' · D159 ta
 D162 dizer em uma frase para onde vai algo intenso e sem rumo · D166 caminhar 20 min sábado e domingo sem meta, dizendo Is 40:31b
 D169 tocar algo confiado e dizer 'Exige-se que eu seja fiel' · D173 fechar por 2 dias uma fonte que turva o coração
 D176 mão na parede 3 min: 'Antes da chuva, a rocha' · D180 DESAFIO DE TRAVESSIA: escolher uma pessoa para a chuva até o fim do Ciclo 3 (retomar no domingo da Sem 39)
+D183 dizer 'Isto não é justo' e 'O SENHOR está comigo aqui' · D187 escrever o provérbio familiar, escrever Ez 18:4, riscar o primeiro
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -108,6 +110,7 @@ Cl 3:22-25 · Gn 2:15 · Ml 3:14-16 · 1Ts 4:11-12 · Jo 12:1-3
 1Co 9:24-27 · Mc 1:32-38 · Fp 3:12-14 · Is 40:29-31 · Pv 31:13-19
 1Co 4:1-5 · Lc 16:10-12 · 2Co 4:16-18 · Pv 4:20-23 · Rt 4:13-17
 Mt 7:24-27 · 1Co 3:10-15 · Is 54:10-11 · At 5:1-11
+Gn 39:19-23 · Jn 1:7-12 · Gn 40:14-15 · Ez 18:1-4 · Gn 38:24-26
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -135,4 +138,4 @@ Mt 7:24-27 · 1Co 3:10-15 · Is 54:10-11 · At 5:1-11
 - ALERTAS Ciclo 3 (Sem 29 Rt 1; Sem 32 1Rs 19; Sem 33 1Sm 1; Sem 34 Lm 3): ver parada-travessia-26.md.
 
 ## Progresso
-Semanas 1-26 concluídas (Ciclo 2 fechado). Próxima: Semana 27 (Gn 39:19-23 · Tamar Gn 38:24-26), início do Ciclo 3 e do Bloco 7.
+Semanas 1-27 concluídas. Próxima: Semana 28 (Gn 50:15-21 · a esposa de Jó Jó 2:9-10).

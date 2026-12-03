@@ -448,7 +448,7 @@ NOTA: escopo da pergunta chega ao terceiro uso no Bloco 2 (Dias 32, 40, 55). Tet
 
 VERSÍCULO RETOMADO · Efésios 1:5
 
-5 E nos predestinou como filhos adotados por meio de Jesus Cristo para si mesmo, conforme o bom prazer de sua vontade.
+5 E nos predestinou como filhos adotados por meio de Jesus Cristo para si mesmo, conforme o bom prazer de sua vontade;
 
 Para si mesmo.
 

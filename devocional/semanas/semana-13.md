@@ -232,11 +232,11 @@ LEITURA · Filipenses 1:3-6
 
 3 Agradeço ao meu Deus todas as vezes que me lembro de vós,
 
-4 sempre orando com alegria por todos vós em todas as minhas orações,
+4 sempre em todas as minhas orações, com alegria, fazendo oração por todos vós,
 
-5 pela vossa participação no evangelho, desde o primeiro dia até agora.
+5 por causa da vossa cooperação com o Evangelho desde o primeiro dia até agora.
 
-6 E disto tenho certeza: aquele que começou em vós a boa obra irá completá-la até o dia de Jesus Cristo.
+6 E disto tenho certeza: aquele que começou em vós a boa obra irá completá-la até o dia de Jesus Cristo .
 
 ÂNCORA
 

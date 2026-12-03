@@ -144,9 +144,9 @@ NOTA: a pergunta final evita prometer que a correção será ouvida.
 
 LEITURA · Zacarias 4:8-10
 
-8 E veio a mim a palavra do SENHOR, dizendo:
+8 E palavra do SENHOR veio a mim, dizendo:
 
-9 "As mãos de Zorobabel fundaram esta casa, e suas mãos a acabarão; e sabereis que o SENHOR dos exércitos me enviou a vós.
+9 As mãos de Zorobabel fundaram esta casa; também suas mãos a completarão, para que saibais que o SENHOR dos exércitos me enviou até vós.
 
 10 Pois quem despreza o dia das pequenas coisas? Pois esses sete se alegrarão ao verem o prumo na mão de Zorobabel (esses são os olhos do SENHOR, que percorrem toda a terra).
 

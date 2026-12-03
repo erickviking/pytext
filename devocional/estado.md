@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D187 categoria contra conta · D188 destinatário deslocado · D190 inversão de sujeito · D191 gesto antes da fala · D192 a fala substituída · D193 escopo da pergunta · D194 paralelo incompleto · D195 pergunta reaberta
+D194 paralelo incompleto · D195 pergunta reaberta · D197 troca de eixo · D198 duas verdades simultâneas · D199 alternativas descartadas · D200 gesto antes da fala · D201 ordem interna da frase · D202 contagem
 
 ## Contagem de movimentos no bloco corrente
-Bloco 7 (Sem 27-30): escopo 2 · ordem interna 1 · troca de eixo 1 · duas verdades 1 · categoria 1 · destinatário 1 · inversão 1 · gesto 1 · fala substituída 1 · paralelo 1 · pergunta reaberta 1 · (não usados: contagem, alternativas, ausente nomeado)
+Bloco 7 (Sem 27-30): ordem interna 2 · escopo 2 · troca 2 · duas verdades 2 · gesto 2 · categoria 1 · destinatário 1 · inversão 1 · fala substituída 1 · paralelo 1 · pergunta reaberta 1 · alternativas 1 · contagem 1 · (não usado: ausente nomeado)
 
 ## Registros (últimas entradas)
-D190 esperança · D191 lamento · D192 confronto · D193 consolo · D194 descanso · D195 contemplação · D196 gratidão
-Ciclo 3: máx 1 confronto por semana; Semana 30 (Bate-Seba) sem confronto.
+D197 esperança · D198 contemplação · D199 confronto · D200 consolo · D201 descanso · D202 lamento · D203 gratidão
+Ciclo 3: Semana 30 (Bate-Seba) SEM confronto.
 
 ## Retomada nomeada
 Bloco 7: retomada nomeada gasta (D184).
-Costuras Sem 28: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex pergunta reaberta · sáb retomada sem citar.
+Costuras Sem 29: ter pergunta reaberta · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 28 terça = verbo pendurado; Sem 29 terça: retomada sem citar ou pergunta reaberta).
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 29 terça = pergunta reaberta; Sem 30 terça: retomada sem citar ou verbo pendurado).
 CICLO 3: ver paradas/parada-travessia-26.md.
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -62,6 +62,7 @@ D169 1Co 4:2 escopo da exigência do guardião: só 'fiel'; v.5 oculto trazido �
 D176 Mt 7:25,27 tempestade igual palavra por palavra; fundamento só nomeado pela chuva · D177 1Co 3:12 seis materiais três e três; os rápidos queimam; 'qual é a obra' · D178 1Co 3:15 sujeito passa da obra queimada para 'o tal se salvará' · D179 Is 54:11 'oprimida, afligida por tempestade, desconsolada' no lugar de 'insensata'; Deus sujeito de 'te fundarei' · D180 1Co 3:11 todos os fundamentos descartados; o único 'já está posto' · D181 At 5:7-8 pergunta reaberta só para Safira ('Dize-me'); resposta é dela
 D183 Gn 39:20-21 prisão inteira primeiro, 'mas o SENHOR foi com José' dentro; capítulo termina preso · D184 Gn 39:22 escopo: 'todos os presos daquela prisão; tudo o que faziam ali'; culpa continua dos outros · D185 Jn 1:8-12 cinco perguntas; identidade primeiro, depois 'por minha causa'; assumir não é se jogar fora · D186 Gn 40:14-15 serve bem e pede 'tira-me desta prisão'; nomeia o dano 'furtado fui' · D187 Ez 18:2-4 provérbio proibido; 'todas as almas são minhas' · D188 Gn 38:25 Tamar envia a prova só ao sogro; 'Olha agora' (הַכֶּר־נָא, eco de 37:32)
 D190 Gn 50:20 mesmo verbo חָשַׁב com dois sujeitos (vós mal / Deus bem); mal continua dos irmãos; v.19 fora do lugar de juiz · D191 Gn 50:17 'José chorou enquanto falavam' antes da resposta; perdoar não é deixar de sentir · D192 Lc 15:30,32 'este teu filho' substituído por 'este teu irmão' · D193 Rm 12:18 'no que for possível de vossa parte': a paz tem parte que não é sua · D194 Gl 6:2,5 βάρη x φορτίον: peso dividido, mochila própria · D195 Jó 2:3,9 afirmação de Deus ('ainda mantém sua integridade') repetida como pergunta pela mulher enlutada; 'falas como uma tola'; 'receberíamos'
+D197 Sl 73:16-17 pensar 'muito trabalhoso' -> 'até que entrei': eixo do cálculo para a presença · D198 Sl 73:13-15 dúvida escrita + não ensinada ('teria traído a geração de teus filhos') · D199 Ez 18:23,32 alternativa 'morte do ímpio' descartada como prazer de Deus · D200 Ap 6:10-11 'até quando' no céu sem repreensão; roupas brancas antes da fala · D201 Hb 4:16 chegar primeiro, 'no tempo adequado' por último · D202 Rt 1:19,21 'elas duas' x 'vazia': Rute não contada
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -88,6 +89,7 @@ D169 tocar algo confiado e dizer 'Exige-se que eu seja fiel' · D173 fechar por 
 D176 mão na parede 3 min: 'Antes da chuva, a rocha' · D180 DESAFIO DE TRAVESSIA: escolher uma pessoa para a chuva até o fim do Ciclo 3 (retomar no domingo da Sem 39)
 D183 dizer 'Isto não é justo' e 'O SENHOR está comigo aqui' · D187 escrever o provérbio familiar, escrever Ez 18:4, riscar o primeiro
 D190 dizer 'Isso foi mal, e foi deles' / 'O que Deus fizer depois é dele' · D194 devolver uma mochila: 'Isto é seu. Eu ajudo se você pedir'
+D197 ir ao lugar habitual com Deus e dizer 'Eu ainda não entendi. Mas eu entro' · D201 ENVELOPE: escrever injustiça e prazo, Hb 4:16, fechar e não abrir até a Sem 39
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -114,6 +116,7 @@ Cl 3:22-25 · Gn 2:15 · Ml 3:14-16 · 1Ts 4:11-12 · Jo 12:1-3
 Mt 7:24-27 · 1Co 3:10-15 · Is 54:10-11 · At 5:1-11
 Gn 39:19-23 · Jn 1:7-12 · Gn 40:14-15 · Ez 18:1-4 · Gn 38:24-26
 Gn 50:15-21 · Lc 15:28-32 · Rm 12:17-21 · Gl 6:2-5 · Jó 2:7-10
+Sl 73:1-17 · Ez 18:23,32 · Ap 6:9-11 · Hb 4:16 · Rt 1:19-21
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -139,6 +142,7 @@ Gn 50:15-21 · Lc 15:28-32 · Rm 12:17-21 · Gl 6:2-5 · Jó 2:7-10
 - sem destino: אֵשֶׁת־חַיִל 'mulher de força' (Pv 31:10; Rt 3:11)
 - ALERTA Sem 39 domingo: retomar o desafio de travessia da Sem 26 (pessoa para a chuva).
 - ALERTAS Ciclo 3 (Sem 29 Rt 1; Sem 32 1Rs 19; Sem 33 1Sm 1; Sem 34 Lm 3): ver parada-travessia-26.md.
+- ALERTA Sem 39 domingo: retomar também o envelope da Sem 29 (D201).
 
 ## Progresso
-Semanas 1-28 concluídas. Próxima: Semana 29 (Sl 73:1-17 · Noemi amarga Rt 1:19-21).
+Semanas 1-29 concluídas. Próxima: Semana 30 ⚠ (Mt 18:21-35 · Bate-Seba 2Sm 12:15-24), fim do Bloco 7.

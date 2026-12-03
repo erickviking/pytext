@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D225 gesto antes da fala · D226 pergunta reaberta · D227 o ausente nomeado · D228 ordem interna da frase · D229 troca de eixo · D230 categoria contra conta · D232 inversão de sujeito · D233 contagem · D234 a fala substituída · D235 escopo da pergunta · D236 alternativas descartadas · D237 destinatário deslocado
+D232 inversão de sujeito · D233 contagem · D234 a fala substituída · D235 escopo da pergunta · D236 alternativas descartadas · D237 destinatário deslocado · D239 duas verdades simultâneas · D240 troca de eixo · D241 o ausente nomeado · D242 ordem interna da frase · D243 pergunta reaberta · D244 gesto antes da fala
 
 ## Contagem de movimentos no bloco corrente
-Bloco 9 (Sem 35-38): nenhum ainda. (Bloco 8 fechado: ver paradas/parada-bloco-08.md)
+Bloco 9 (Sem 35-38): duas verdades 1 · troca de eixo 1 · ausente nomeado 1 · ordem interna 1 · pergunta reaberta 1 · gesto 1
 
 ## Registros (últimas entradas)
-D232 esperança · D233 descanso · D234 lamento · D235 consolo · D236 celebração · D237 contemplação · D238 gratidão
-Bloco 8 sem confronto. Acumulado: 27/215 (13%).
+D239 contemplação · D240 adoração · D241 gratidão · D242 confronto · D243 esperança · D244 lamento · D245 descanso
+Sem 35: 1 confronto (D242). Acumulado: 28/222 (13%).
 
 ## Retomada nomeada
-Bloco 9: retomada nomeada livre (usar na terça da Sem 35).
-Costuras Sem 34: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex pergunta reaberta · sáb retomada sem citar.
+Bloco 9: retomada nomeada gasta (D240).
+Costuras Sem 35: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 35 terça = retomada nomeada do bloco).
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 36 terça livre entre as três).
 CICLO 3: ver paradas/parada-travessia-26.md, parada-bloco-07.md e parada-bloco-08.md.
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -68,6 +68,7 @@ D211 Sl 42:5-6,11 a pergunta à alma não cura no v.5; reaberta com as mesmas pa
 D218 1Rs 19:3-4 foge 'por salvar sua vida' e pede 'tira minha alma'; o pedido tem endereço, 'ó SENHOR' · D219 1Rs 19:10,18 'eu só restei' x 'sete mil' joelhos · D220 Mq 7:8 'assentado em trevas' + 'o SENHOR será minha luz' na mesma frase · D221 Sl 32:7 x 1Rs 19:9 'se meteu' (Elias sujeito) / 'tu és meu esconderijo' (Deus sujeito); Deus canta ao redor · D222 Mt 26:38 'tudo bem' trocado por 'cheia de tristeza até a morte'; 'ficai aqui' presença, não solução · D223 2Rs 4:23,26-30 'Paz' 2x; a terceira não vem; 'Deixa-a'; 'não te deixarei'
 D225 Hc 2:1-2 depois da queixa, antes da resposta: 'estarei, ficarei, vigiarei'; resposta sem repreensão · D226 Hc 1:12-13 pergunta reaberta mais dura, apoiada em 'desde o princípio, meu Deus, meu Santo' · D227 Jó 42:7-8 Jó ausente nomeado 4x 'meu servo'; ira contra os das respostas · D228 Sl 139:4 ausência da palavra, 'eis', 'já conheces tudo': saber antes da fala · D229 Hc 2:2-3 'até quando' respondido com tarefa, não data: 'escreve'; 'se tardar, espera' · D230 1Sm 1:4-8 porções e 'melhor que dez filhos' (conta) x dor de outra categoria; Ana não responde, chora e não come
 D232 Lm 3:19-21 'lembrar' em três sujeitos: Deus (pedido), a alma (involuntária), eu (ato, 'trarei de volta') · D233 Lm 3:25-27 três 'bom': Deus, esperar em silêncio, jugo; silêncio diante de Deus, não do dano · D234 Sl 88 a virada de louvor trocada por 'trevas' no fim; fé na primeira linha · D235 Is 50:10 'quem teme ao SENHOR' e 'anda em trevas sem luz nenhuma' na mesma pessoa · D236 Hc 3:17-18 seis fontes descartadas; 'mesmo assim eu me alegrarei' · D237 Jo 19:25-27 Maria sem fala, 'junto à cruz'; 'eis aí teu filho' desloca o olhar para o discípulo
+D239 Hb 11:13 'morreram sem receberem' + 'viram de longe, creram, felicitaram-se' na mesma frase · D240 Hb 11:16 eixo do resultado para o nome: 'não se envergonha de ser chamado o Deus deles' · D241 Jo 4:38 'outros trabalharam', semeadores ausentes nomeados; 'para que ambos se alegrem' · D242 1Co 15:58 ordens, razão, por último 'no Senhor'; 'portanto' apoia na ressurreição · D243 Jr 32:17,25,27 campo comprado no cerco; afirmação de Jeremias devolvida por Deus como pergunta · D244 2Sm 21:10-11 Rispa sem fala; de dia aves, de noite animais; 'foi dito a Davi o que fazia Rispa'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -100,6 +101,7 @@ D211 dizer a si pelo nome 'Por que estás abatida? Espera em Deus' · D215 MAPA 
 D218 dizer a Deus o tamanho do cansaço ('basta'); se houver ideia de morte, contar a alguém ou ligar 188 · D222 trocar um 'tudo bem' por frase verdadeira a uma pessoa e pedir presença, não conselho
 D225 de pé na janela, dizer a pergunta e ficar 1 min em silêncio olhando · D229 CARTÃO visível com a pergunta e Hc 2:3, ler 'se tardar, espera' até o fim do bloco
 D232 pegar o mapa e dizer 'Isto eu trago de volta à memória' · D236 LISTA 'Ainda que' concreta + Hc 3:18, ler em voz alta e guardar com o mapa
+D239 olhar o ponto mais distante, dizer o nome de alguém por quem ora sem ver resposta e 'Eu vejo de longe' · D243 gesto concreto por um futuro que talvez não veja (árvore, quantia guardada, carta do que crê, ensinar algo)
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -132,6 +134,7 @@ Sl 42:1-11 · Is 43:1-2 · 2Co 4:7-9 · 1Sm 30:3-7 · Gn 21:14-19
 1Rs 19:1-10,18 · Mq 7:8 · Sl 32:6-7 · Mt 26:36-41 · 2Rs 4:18-30
 Hc 1:1-4,12-13 · Hc 2:1-4 · Jó 42:7-8 · Sl 139:4 · 1Sm 1:1-8
 Lm 3:17-27 · Sl 88:1-3,13-18 · Is 50:10 · Hc 3:17-18 · Jo 19:25-27
+Hb 11:8-16 · Jo 4:35-38 · 1Co 15:57-58 · Jr 32:6-27 · 2Sm 21:8-11
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -166,4 +169,4 @@ Lm 3:17-27 · Sl 88:1-3,13-18 · Is 50:10 · Hc 3:17-18 · Jo 19:25-27
 - ALERTA Bloco 9 inteiro: nenhuma entrada termina em recompensa (mapa: 'o menos negociável dos doze').
 
 ## Progresso
-Semanas 1-34 concluídas (Bloco 8 fechado). Próxima: Semana 35 (Hb 11:8-16 · Rispa 2Sm 21:10-14).
+Semanas 1-35 concluídas. Próxima: Semana 36 ↻ (At 21:10-14 · Ester Et 4:10-17).

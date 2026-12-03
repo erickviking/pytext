@@ -345,7 +345,7 @@ LEITURA · Atos 18:24-28
 
 Áquila e Priscila, ao o ouvirem, tomaram-no consigo, e explicaram mais detalhadamente o caminho de Deus. (v. 26)
 
-Quem forma com as mãos às vezes também forma com uma conversa à mesa da cozinha.
+Quem poderia aprender, se você deixasse o pão passar pelas mãos dela? Em Éfeso, a resposta foi um pregador que já parecia pronto.
 
 Apolo chegou a Éfeso com tudo o que impressiona: eloquente, bem preparado nas Escrituras, fervoroso, ousado. Falava bem e ensinava corretamente. Mas faltava uma parte. Ele conhecia só o batismo de João.
 
@@ -371,7 +371,7 @@ Quem você tem ouvido falar bem, mas com uma parte faltando? E como seria levá-
 
 **Bloco B**
 
-286 | 41 | 4 · Eu multiplico | ASSUMIR · Eu assumo o que é maior que eu | Formar é diferente de ajudar | sábado · coloca num rosto | gratidão | Atos 18:24-28 | Atos 18:26b | encarna o formar numa mulher que, com o marido, completa a formação de um pregador em casa; costura por retomada sem citar (formar no caminho, da sexta) | Atos 18:26 - a ordem: "ao o ouvirem" (ouvem até o fim), "tomaram-no consigo" (levam para longe do público), "explicaram mais detalhadamente" (completam o que estava certo, sem desmontar); o eloquente é formado por artesãos | sem ação, fecho em pergunta, sem oração | não se aplica | Priscila · Atos 18:24-28 | ouvir, levar para perto, completar | casamento; o casal que serve junto | ordem interna da frase | casamento
+286 | 41 | 4 · Eu multiplico | ASSUMIR · Eu assumo o que é maior que eu | Formar é diferente de ajudar | sábado · coloca num rosto | gratidão | Atos 18:24-28 | Atos 18:26b | encarna o formar numa mulher que, com o marido, completa a formação de um pregador em casa; costura por pergunta reaberta (reabre a pergunta de quinta: quem poderia aprender se o pão passasse pelas mãos dela?) | Atos 18:26 - a ordem: "ao o ouvirem" (ouvem até o fim), "tomaram-no consigo" (levam para longe do público), "explicaram mais detalhadamente" (completam o que estava certo, sem desmontar); o eloquente é formado por artesãos | sem ação, fecho em pergunta, sem oração | não se aplica | Priscila · Atos 18:24-28 | ouvir, levar para perto, completar | casamento; o casal que serve junto | ordem interna da frase | casamento
 
 **Bloco C**
 

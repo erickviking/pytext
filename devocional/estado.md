@@ -30,7 +30,7 @@ Sem 41: 1 confronto (D284). Acumulado: 32/264 (12%).
 
 ## Retomada nomeada
 Bloco 10: retomada nomeada gasta (D275).
-Costuras Sem 41: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
+Costuras Sem 41: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
 REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 42 terça: verbo pendurado ou pergunta reaberta).
 CICLO 4: sem a linha REVISOR do Ciclo 3; até 2 confrontos por semana; ver paradas/parada-travessia-39.md.

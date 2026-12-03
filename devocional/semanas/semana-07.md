@@ -308,7 +308,7 @@ LEITURA · 1 Samuel 16:11
 
 não nos assentaremos à mesa até que ele venha aqui. (v. 11)
 
-Maior do que o coração, e maior do que a lista que o pai fez.
+Quem fica com a última palavra sobre quem entra na conta? Ontem essa pergunta ficou aberta sobre o coração. Hoje ela aparece na boca de um pai.
 
 Jessé tinha oito filhos e trouxe sete. Quando Samuel pergunta se acabaram, a resposta revela o que o pai pensava do caçula: ainda resta o mais novo, que apascenta as ovelhas. Não diz o nome. Diz a idade e a função. Nem tinha passado pela cabeça dele que aquele menino pudesse estar na conta.
 
@@ -336,7 +336,7 @@ Senhor, tu esperaste por quem ninguém contou. Abre os meus olhos para quem est�
 
 **Bloco B**
 
-47 | 7 | 1 · Eu decido | ENXERGAR · Eu vejo quem eu sou | Deus não vê como se vê | sexta · coloca nas mãos | celebração | 1 Samuel 16:11 | 1 Samuel 16:11b | verbo pendurado: abre com "maior", palavra-eixo da quinta, e volta ao versículo da âncora que a segunda deixou sem abrir | 1 Samuel 16:11 - o pai descreve o oitavo filho pela idade e pela função, sem o nome, e não o tinha incluído na conta; Samuel reabre a contagem ("acabaram-se?") e suspende a refeição do sacrifício até que o não contado chegue: a mesa não começa sem ele | não começar uma refeição do fim de semana sem quem costuma ficar de fora (ou, sendo a própria leitora, sentar-se desde o começo) | uma refeição no fim de semana | não se aplica | a pergunta que reabre a contagem; a mesa suspensa | filhos; o caçula que não entrou na conta | pergunta reaberta | filhos
+47 | 7 | 1 · Eu decido | ENXERGAR · Eu vejo quem eu sou | Deus não vê como se vê | sexta · coloca nas mãos | celebração | 1 Samuel 16:11 | 1 Samuel 16:11b | pergunta reaberta: abre com a pergunta que a quinta deixou (quem tem a última palavra) e volta ao versículo da âncora que a segunda deixou sem abrir | 1 Samuel 16:11 - o pai descreve o oitavo filho pela idade e pela função, sem o nome, e não o tinha incluído na conta; Samuel reabre a contagem ("acabaram-se?") e suspende a refeição do sacrifício até que o não contado chegue: a mesa não começa sem ele | não começar uma refeição do fim de semana sem quem costuma ficar de fora (ou, sendo a própria leitora, sentar-se desde o começo) | uma refeição no fim de semana | não se aplica | a pergunta que reabre a contagem; a mesa suspensa | filhos; o caçula que não entrou na conta | pergunta reaberta | filhos
 
 **Bloco C**
 
@@ -344,6 +344,7 @@ nenhuma.
 
 **Bloco D**
 
+NOTA: costura corrigida antes do fechamento da semana: a versão inicial abria por verbo pendurado, já usado na terça; trocada por pergunta reaberta (regra de não repetir forma na semana).
 NOTA: a alternativa "se não houver refeição... ligue" é a mesma tarefa (incluir quem fica de fora) para quem não terá refeição coletiva; não é segunda tarefa.
 NOTA: "cheirando a ovelha" é imagem de cena, não afirmação do texto.
 NOTA: "mesa" traduz verbo de cercar/assentar ao redor (סבב) no hebraico; a edição usa "à mesa". Argumento não depende do termo.

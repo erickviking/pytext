@@ -363,7 +363,7 @@ Que nome você está deixando ser apagado porque "é como as coisas funcionam", 
 
 **Bloco B**
 
-111 | 16 | 2 · Eu sustento | ASSUMIR · Eu assumo o que já comecei | A obra continua quando ninguém aplaude | sábado · coloca num rosto | confronto | Números 27:1-7 | Números 27:4 | encarna a obra sem aplauso em cinco irmãs que defendem o nome de um pai morto; costura por retomada sem citar (agradecer pelo nome, ação da sexta, sem nomeá-la) | Números 27:1-4 - as cinco são nomeadas uma a uma; vão a público diante de todo o poder; reabrem com um "por que?" uma questão que todos consideravam fechada (herança só por filho homem); pedem primeiro pelo nome do pai e só depois por si | sem ação, fecho em pergunta, sem oração | as filhas de Zelofeade · Números 27:1-7 | a pergunta que reabre uma regra fechada | explicação e sentido; "é como as coisas funcionam" | pergunta reaberta | explicação e sentido
+111 | 16 | 2 · Eu sustento | ASSUMIR · Eu assumo o que já comecei | A obra continua quando ninguém aplaude | sábado · coloca num rosto | confronto | Números 27:1-7 | Números 27:4 | encarna a obra sem aplauso em cinco irmãs que defendem o nome de um pai morto; costura por retomada sem citar (agradecer pelo nome, ação da sexta, sem nomeá-la) | Números 27:1-4 - as cinco são nomeadas uma a uma; vão a público diante de todo o poder; reabrem com um "por que?" uma questão que todos consideravam fechada (herança só por filho homem); pedem primeiro pelo nome do pai e só depois por si | sem ação, fecho em pergunta, sem oração | não se aplica | as filhas de Zelofeade · Números 27:1-7 | a pergunta que reabre uma regra fechada | explicação e sentido; "é como as coisas funcionam" | pergunta reaberta | explicação e sentido
 
 **Bloco C**
 

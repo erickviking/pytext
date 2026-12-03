@@ -19,22 +19,21 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D319 gesto antes da fala · D320 contagem · D321 troca de eixo · D323 ordem interna da frase · D324 o ausente nomeado · D325 categoria contra conta · D326 alternativas descartadas · D327 escopo da pergunta · D328 destinatário deslocado
+D326 alternativas descartadas · D327 escopo da pergunta · D328 destinatário deslocado · D330 contagem · D331 duas verdades simultâneas · D332 a fala substituída · D333 paralelo incompleto · D334 troca de eixo · D335 inversão de sujeito
 
 ## Contagem de movimentos no bloco corrente
-Bloco 12 (Sem 48-51): nenhum movimento usado ainda. (Bloco 11 fechado: destinatário 3 · demais 1-2; ver paradas/parada-bloco-11.md)
+Bloco 12 (Sem 48-51): contagem 1 · duas verdades 1 · fala substituída 1 · paralelo incompleto 1 · troca de eixo 1 · inversão 1
 
 ## Registros (últimas entradas)
-D323 esperança · D324 consolo · D325 lamento · D326 confronto · D327 contemplação · D328 gratidão · D329 descanso
-Sem 47: 1 confronto (D326). Acumulado: 36/306 (12%). Bloco 11 teve 2 confrontos; Bloco 12 pode ter um por semana.
+D330 contemplação · D331 celebração · D332 lamento · D333 confronto · D334 esperança · D335 consolo · D336 descanso
+Sem 48: 1 confronto (D333). Acumulado: 37/313 (12%).
 
 ## Retomada nomeada
-Bloco 12: retomada nomeada disponível (terça da Sem 48).
-Costuras Sem 47: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb pergunta reaberta.
+Bloco 12: retomada nomeada gasta (D331).
+Costuras Sem 48: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
 REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
 CICLO 4: sem a linha REVISOR do Ciclo 3; até 2 confrontos por semana; ver paradas/parada-travessia-39.md.
-DOMÍNIOS a levar ao Bloco 12: casamento (zero no Bloco 11).
 LEITURA COM DOIS LIVROS: pôr a linha 'Livro N' antes dos versículos do segundo livro (verificar.py).
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -83,6 +82,7 @@ D302 1Cr 22:7,8,10 'edificar' troca de sujeito (Davi -> não edificarás -> ele 
 D309 Sl 145:4-7 sete verbos de falar, cinco no plural, dois no singular encaixados · D310 Sl 78:7 esperança, memória, mandamentos, nessa ordem · D311 Jz 2:7,10 geração fiel e não transmitida; o texto só registra o vazio · D312 Is 56:3,5 'sou uma árvore seca' proibida e substituída por 'lugar e nome... que nunca se apagará' · D313 Js 4:6 pergunta das crianças prevista para 'amanhã'; memorial que reabre a pergunta · D314 Lc 1:48 'humilde condição' e 'todas as gerações me chamarão bem-aventurada' na mesma frase
 D316 Jo 1:47-48 quem vinha ver é visto primeiro; 'antes que Filipe te chamasse... eu te vi' · D317 Jo 1:46 pergunta pelo lugar ('de Nazaré'), resposta pela pessoa ('Vem, e vê') · D318 Jo 4:28-29,42 'vinde, vede' dirigido ao povo que a evitava; 'já não é por causa do que tu disseste' · D319 At 9:27 'Mas Barnabé': tomou-o consigo, trouxe-o, só então contou · D320 1Ts 1:3 obra da fé, trabalho do amor, firmeza da esperança: três esforços reconhecidos · D321 Lc 1:42-43 Isabel troca o eixo para Maria; a mais velha se curva diante da mais nova
 D323 Ap 21:5 'faço novas todas as coisas': renovar o que existe, não substituir · D324 Ap 21:4 gesto (limpará toda lágrima) e quatro ausentes nomeados · D325 Is 49:4,6 'em vão' respondido por 'é pouco demais... luz das nações' · D326 Is 65:22-23 'não edificarão para que outros habitem, nem plantarão para que outros comam'; 'não trabalharão em vão' · D327 1Ts 4:13 'não vos entristeçais como os outros que não têm esperança': a tristeza fica · D328 Lc 2:38 Ana fala 'a todos os que esperavam a redenção'
+D330 Mt 25:14-15 'entregou-lhes seus bens'; cinco, dois, um, 'conforme sua capacidade'; 'logo partiu' · D331 Mt 25:21,23 'sobre o pouco' dito de cinco talentos; frase idêntica para resultados diferentes · D332 Mt 25:24 'entregaste-me' substituído por 'eu te conhecia, que és homem severo' · D333 Mt 25:26 o senhor repete a descrição e deixa de fora 'severo'; os banqueiros como passo mínimo · D334 1Pe 4:10 de dona a administradora da 'variada graça' · D335 2Rs 22:15 o sujeito passa a Hulda; o rei vira 'o homem que vos enviou a mim'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -128,6 +128,7 @@ D302 dizer a Deus o nome de quem talvez realize um sonho seu e uma coisa a prepa
 D309 contar em voz alta uma obra de Deus em um minuto · D313 pôr um objeto-memorial visível em casa e preparar a resposta
 D316 um minuto de silêncio lembrando a própria 'figueira' · D320 dizer ou escrever a alguém três coisas concretas que você vê Deus fazendo nela
 D323 dizer Ap 21:5 em voz alta diante de algo gasto da casa · D327 procurar alguém de luto, dizer o nome de quem morreu e ouvir
+D330 dizer a Deus uma coisa que ele confiou, terminando com 'isso é teu' · D334 usar um dom guardado uma vez para servir alguém (versão mínima se houver medo)
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -173,6 +174,7 @@ Mc 10:35-45,51-52 · Lc 15:20-22 · Gl 5:13-14 · At 6:1,5-6 · Rm 16:1-2
 Sl 145:3-7 · Sl 78:4-7 · Jz 2:7-10 · Is 56:3-5 · Js 4:4-7 · Lc 1:46-55
 Jo 1:43-49 · Jo 4:28-30,39-42 · At 9:26-28 · 1Ts 1:2-3 · Lc 1:39-45
 Ap 21:1-7 · Is 49:4,6 · Is 65:21-23 · 1Ts 4:13-14,18 · Lc 2:36-38
+Mt 25:14-30 · 1Pe 4:10-11 · 2Rs 22:11-20
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -211,4 +213,4 @@ Ap 21:1-7 · Is 49:4,6 · Is 65:21-23 · 1Ts 4:13-14,18 · Lc 2:36-38
 - sem destino: At 21:9 quatro filhas de Filipe que profetizavam (candidata Bloco 10 ou Sem 51).
 
 ## Progresso
-Semanas 1-47 concluídas. Bloco 11 fechado. Próxima: Semana 48 (Mt 25:14-30 · Hulda 2Rs 22:11-20; alerta D130).
+Semanas 1-48 concluídas. Próxima: Semana 49 ↻ (Jo 12:23-26 · Maria de Betânia Mc 14:3-9; alertas D160, D45).

@@ -19,25 +19,27 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D22 inversão de sujeito · D23 ordem interna da frase · D24 categoria contra conta · D25 troca de eixo · D26 destinatário deslocado · D27 a fala substituída
+D27 a fala substituída · D29 contagem · D30 inversão de sujeito · D31 paralelo incompleto · D32 escopo da pergunta · D33 o ausente nomeado · D34 destinatário deslocado
 
 ## Contagem de movimentos no bloco corrente
-(Bloco 2 começa na Semana 5 - zerado)
+Bloco 2 (Sem 5-8): contagem 1 · inversão de sujeito 1 · paralelo incompleto 1 · escopo da pergunta 1 · o ausente nomeado 1 · destinatário deslocado 1
 
 ## Registros (últimas entradas)
-D22 confronto · D23 contemplação · D24 esperança · D25 consolo · D26 celebração · D27 lamento · D28 descanso
+D29 confronto · D30 adoração · D31 esperança · D32 consolo · D33 descanso · D34 lamento · D35 gratidão
 
 ## Retomada nomeada
-Bloco 1: gasta (D2). Bloco 2: disponível.
+Bloco 1: gasta (D2). Bloco 2: gasta (D30). Bloco 3: disponível.
+Costuras da última semana (Sem 5): ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
+D29 Sl 139:16 olhar datado antes do primeiro dia · D30 Sl 139:14 passiva + "tuas obras", valor da autoria · D31 Lc 10:20 antítese assimétrica: nome escrito (passiva) x efeito produzido · D32 Is 49:4-5 "contudo" de honra no versículo do fracasso, "nos olhos do SENHOR" · D33 Sl 139:2-3 inventário de posturas sem trabalho · D34 Gn 16:1-8,13 ninguém fala com Agar até o anjo; ela nomeia Deus
 
 ## Ações já pedidas
-D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver
+D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
 
 ## Textos já usados (não repetir texto novo entre dias)
-Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15
+Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -52,6 +54,9 @@ Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 ·
 - Sem 44: Tg 4:14 vapor
 - Semana de casamento / Sem 41: Gn 18:13 fala de Sara reportada sem a parte sobre Abraão
 - sem destino: 1Jo 1:9 fiel e justo
+- Sem 33: Sl 139:4 conhecida antes de explicar
+- Sem 44/Bloco 11: Is 49:6 missão ampliada depois da queixa
+- Sem 12 ou 31: Gn 16:8 responde de onde vem, não para onde vai
 
 ## Progresso
-Semanas 1-4 concluídas (Bloco 1). Próxima: Semana 5.
+Semanas 1-5 concluídas. Próxima: Semana 6 (Juízes 6:11-16 · Raabe Js 2:8-14). Domínios usados Sem 5: dinheiro x2, corpo, casa, tempo, autoimagem.

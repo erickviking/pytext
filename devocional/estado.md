@@ -19,21 +19,21 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D340 escopo da pergunta · D341 duas verdades simultâneas · D342 gesto antes da fala · D344 destinatário deslocado · D345 a fala substituída · D346 troca de eixo · D347 paralelo incompleto · D348 contagem · D349 ordem interna da frase
+D347 paralelo incompleto · D348 contagem · D349 ordem interna da frase · D351 inversão de sujeito · D352 o ausente nomeado · D353 duas verdades simultâneas · D354 categoria contra conta · D355 pergunta reaberta · D356 a fala substituída
 
 ## Contagem de movimentos no bloco corrente
-Bloco 12 (Sem 48-51): contagem 2 · duas verdades 2 · fala substituída 2 · paralelo incompleto 2 · troca de eixo 2 · ordem interna 2 · inversão 1 · alternativas 1 · categoria 1 · escopo 1 · gesto 1 · destinatário 1 (livres: ausente nomeado, pergunta reaberta)
+Semana 52 (travessia): nenhum movimento usado ainda. (Bloco 12 fechado: duas verdades 3 · fala substituída 3 · demais 1-2; ver paradas/parada-bloco-12.md)
 
 ## Registros (últimas entradas)
-D344 esperança · D345 confronto · D346 adoração · D347 consolo · D348 celebração · D349 gratidão · D350 descanso
-Sem 50: 1 confronto (D345). Acumulado: 39/327 (12%).
+D351 esperança · D352 contemplação · D353 celebração · D354 confronto · D355 gratidão · D356 adoração · D357 descanso
+Sem 51: 1 confronto (D354). Acumulado: 40/334 (12%).
 
 ## Retomada nomeada
-Bloco 12: retomada nomeada gasta (D331).
-Costuras Sem 50: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
+Semana 52 (travessia): retomada nomeada disponível.
+Costuras Sem 51: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 51 terça: verbo pendurado ou pergunta reaberta).
-CICLO 4: sem a linha REVISOR do Ciclo 3; até 2 confrontos por semana; ver paradas/parada-travessia-39.md.
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
+TRAVESSIA: segunda olha para trás e nomeia o que o ciclo produziu; sexta 'O DESAFIO DE ENTRADA'; domingo PERGUNTA DO CICLO RETOMADA; marcar ESTRUTURA.
 LEITURA COM DOIS LIVROS: pôr a linha 'Livro N' antes dos versículos do segundo livro (verificar.py).
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -85,6 +85,7 @@ D323 Ap 21:5 'faço novas todas as coisas': renovar o que existe, não substitui
 D330 Mt 25:14-15 'entregou-lhes seus bens'; cinco, dois, um, 'conforme sua capacidade'; 'logo partiu' · D331 Mt 25:21,23 'sobre o pouco' dito de cinco talentos; frase idêntica para resultados diferentes · D332 Mt 25:24 'entregaste-me' substituído por 'eu te conhecia, que és homem severo' · D333 Mt 25:26 o senhor repete a descrição e deixa de fora 'severo'; os banqueiros como passo mínimo · D334 1Pe 4:10 de dona a administradora da 'variada graça' · D335 2Rs 22:15 o sujeito passa a Hulda; o rei vira 'o homem que vos enviou a mim'
 D337 Jo 12:24 duas possibilidades; 'não morrer' descartada pelo resultado: 'fica só' · D338 Jo 12:25 amar a vida é perdê-la; 'odiar' como preterir (cuidado: 188) · D339 Fp 2:17-18 do 'derramado como oferta' à alegria 'com todos vós' e 'comigo' · D340 Is 58:11 caixa-d'água x 'manancial... cujas águas nunca faltam' · D341 2Co 12:15 'me gastarei, e me deixarei gastar'; 'quanto mais eu vos amo, menos sou amado' · D342 Mc 14:3 quebra o vaso e derrama; ela não fala nenhuma vez
 D344 2Tm 4:1-5 ordens todas para o 'tu'; 'Tu, porém': a despedida endereçada a quem fica · D345 2Tm 4:3-4 a verdade substituída por instrutores escolhidos pela coceira e por mitos · D346 Hb 12:1-2 da nuvem de testemunhas para 'olhando para Jesus' · D347 2Tm 4:10-11 x At 15:38 Demas e Marcos; só um volta; 'toma Marcos... muito útil' · D348 2Tm 4:13 capa, livros, pergaminhos · D349 Rm 16:7 a frase cresce e termina em 'antes de mim em Cristo'
+D351 At 1:6,8 'tu restaurarás' -> 'vós recebereis... sereis minhas testemunhas' · D352 At 1:11 'Este Jesus': o ausente nomeado que vai voltar · D353 Mt 28:8 'com temor e grande alegria' correndo · D354 At 4:13 'sem instrução e ordinários' x 'haviam estado com Jesus' · D355 Rm 10:14-15 perguntas que descem até os pés · D356 Jo 20:13 x 20:18 'levaram o meu Senhor' -> 'tinha visto o Senhor'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -133,6 +134,7 @@ D323 dizer Ap 21:5 em voz alta diante de algo gasto da casa · D327 procurar alg
 D330 dizer a Deus uma coisa que ele confiou, terminando com 'isso é teu' · D334 usar um dom guardado uma vez para servir alguém (versão mínima se houver medo)
 D337 segurar um grão um minuto e perguntar o que está guardado inteiro · D341 fazer algo que custe por quem devolve pouco, sem cobrar nem contar
 D344 dizer a Deus o nome de quem continuará algo seu e uma frase com 'tu, porém' · D348 visitar ou ligar para alguém em fase final ou difícil; perguntar do que precisa e o que quer ler ou aprender
+D351 pedir em voz alta poder para ser testemunha na sua 'Jerusalém' · D355 ir até alguém da casa ou família e contar uma coisa que Jesus fez neste ano
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -181,6 +183,7 @@ Ap 21:1-7 · Is 49:4,6 · Is 65:21-23 · 1Ts 4:13-14,18 · Lc 2:36-38
 Mt 25:14-30 · 1Pe 4:10-11 · 2Rs 22:11-20
 Jo 12:23-26 · Fp 2:17-18 · Is 58:10-11 · 2Co 12:14-15 · Mc 14:3-9
 2Tm 4:1-5,9-11,13 · At 15:37-39 · Hb 12:1-2 · Rm 16:7
+At 1:6-11 · Mt 28:5-8 · At 4:13 · Rm 10:13-15 · Jo 20:11-18
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -219,4 +222,4 @@ Jo 12:23-26 · Fp 2:17-18 · Is 58:10-11 · 2Co 12:14-15 · Mc 14:3-9
 - sem destino: At 21:9 quatro filhas de Filipe que profetizavam (candidata Bloco 10 ou Sem 51).
 
 ## Progresso
-Semanas 1-50 concluídas. Próxima: Semana 51 ↻ (At 1:6-11 · Maria Madalena Jo 20:11-18); fecha Bloco 12.
+Semanas 1-51 concluídas. Blocos 1-12 fechados. Próxima: Semana 52 TRAVESSIA (Jo 21:15-19 · mulheres da genealogia Mt 1:1-6,16) e Dia 365.

@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D205 destinatário deslocado · D206 a fala substituída · D207 inversão de sujeito · D208 duas verdades simultâneas · D209 o ausente nomeado · D211 pergunta reaberta · D212 troca de eixo · D213 ordem interna da frase · D214 alternativas descartadas · D215 gesto antes da fala · D216 escopo da pergunta
+D211 pergunta reaberta · D212 troca de eixo · D213 ordem interna da frase · D214 alternativas descartadas · D215 gesto antes da fala · D216 escopo da pergunta · D218 destinatário deslocado · D219 contagem · D220 duas verdades simultâneas · D221 inversão de sujeito · D222 a fala substituída · D223 paralelo incompleto
 
 ## Contagem de movimentos no bloco corrente
-Bloco 8 (Sem 31-34): pergunta reaberta 1 · troca de eixo 1 · ordem interna 1 · alternativas 1 · gesto 1 · escopo 1
+Bloco 8 (Sem 31-34): pergunta reaberta 1 · troca de eixo 1 · ordem interna 1 · alternativas 1 · gesto 1 · escopo 1 · destinatário 1 · contagem 1 · duas verdades 1 · inversão 1 · fala substituída 1 · paralelo incompleto 1
 
 ## Registros (últimas entradas)
-D211 lamento · D212 contemplação · D213 adoração · D214 consolo · D215 esperança · D216 celebração · D217 gratidão
-Sem 31 sem confronto. Acumulado: 27/194 (14%).
+D218 lamento · D219 contemplação · D220 esperança · D221 descanso · D222 consolo · D223 lamento · D224 descanso
+Sem 31-32 sem confronto. Acumulado: 27/201 (13%).
 
 ## Retomada nomeada
 Bloco 8: retomada nomeada gasta (D212).
-Costuras Sem 31: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
+Costuras Sem 32: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex pergunta reaberta · sáb retomada sem citar.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 31 terça = retomada nomeada; Sem 32 terça livre).
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 32 terça = verbo pendurado; Sem 33 terça = retomada sem citar ou pergunta reaberta).
 CICLO 3: ver paradas/parada-travessia-26.md e parada-bloco-07.md.
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
@@ -65,6 +65,7 @@ D190 Gn 50:20 mesmo verbo חָשַׁב com dois sujeitos (vós mal / Deus bem); 
 D197 Sl 73:16-17 pensar 'muito trabalhoso' -> 'até que entrei': eixo do cálculo para a presença · D198 Sl 73:13-15 dúvida escrita + não ensinada ('teria traído a geração de teus filhos') · D199 Ez 18:23,32 alternativa 'morte do ímpio' descartada como prazer de Deus · D200 Ap 6:10-11 'até quando' no céu sem repreensão; roupas brancas antes da fala · D201 Hb 4:16 chegar primeiro, 'no tempo adequado' por último · D202 Rt 1:19,21 'elas duas' x 'vazia': Rute não contada
 D204 Mt 18:23-27 o rei 'quis fazer contas' (10.000 talentos) antes de perdoar; perdão cancela cobrança, não apaga a conta · D205 Mt 18:31 conservos entristecem-se e 'foram denunciar a seu senhor' · D206 2Sm 12:3-4 cordeira 'como filha' (ke-bat / Bat-Sheba): sedutora substituída por cordeira tomada · D207 Gn 4:10 sujeito de 'clama' é a voz do sangue · D208 Lc 17:3 'tenham cuidado por vós mesmos' + 'perdoa-lhe'; repreende-o; perdão ilimitado, acesso não · D209 2Sm 12:15,24 'a mulher de Urias' sem nome; ausente nos 7 dias; nomeada 'Bate-Seba sua mulher' no v.24
 D211 Sl 42:5-6,11 a pergunta à alma não cura no v.5; reaberta com as mesmas palavras no v.11 · D212 Sl 42:3,8 o mesmo 'dia e noite' medido por lágrimas (v.3) e pelo que Deus manda (v.8, 'comigo') · D213 Is 43:1 Criador, Formador, resgatei, chamei, por último 'tu és meu' · D214 2Co 4:8-9 quatro pares: só o extremo descartado · D215 1Sm 30:6 'Davi se esforçou no SENHOR seu Deus' antes de falar · D216 Gn 16:8 x 21:17 pergunta de rota -> 'Que tens, Agar?'; fonte já estava ali
+D218 1Rs 19:3-4 foge 'por salvar sua vida' e pede 'tira minha alma'; o pedido tem endereço, 'ó SENHOR' · D219 1Rs 19:10,18 'eu só restei' x 'sete mil' joelhos · D220 Mq 7:8 'assentado em trevas' + 'o SENHOR será minha luz' na mesma frase · D221 Sl 32:7 x 1Rs 19:9 'se meteu' (Elias sujeito) / 'tu és meu esconderijo' (Deus sujeito); Deus canta ao redor · D222 Mt 26:38 'tudo bem' trocado por 'cheia de tristeza até a morte'; 'ficai aqui' presença, não solução · D223 2Rs 4:23,26-30 'Paz' 2x; a terceira não vem; 'Deixa-a'; 'não te deixarei'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -94,6 +95,7 @@ D190 dizer 'Isso foi mal, e foi deles' / 'O que Deus fizer depois é dele' · D1
 D197 ir ao lugar habitual com Deus e dizer 'Eu ainda não entendi. Mas eu entro' · D201 ENVELOPE: escrever injustiça e prazo, Hb 4:16, fechar e não abrir até a Sem 39
 D204 dizer o tamanho da ofensa e 'Eu não vou cobrar. Entrego a Deus' · D208 contar a Deus a história inteira de um dano (30 min), 'Foi grave. E eu entrego a ti'
 D211 dizer a si pelo nome 'Por que estás abatida? Espera em Deus' · D215 MAPA DAS LEMBRANÇAS (5+ lugares onde Deus esteve), levar na bolsa até a Sem 34
+D218 dizer a Deus o tamanho do cansaço ('basta'); se houver ideia de morte, contar a alguém ou ligar 188 · D222 trocar um 'tudo bem' por frase verdadeira a uma pessoa e pedir presença, não conselho
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -123,6 +125,7 @@ Gn 50:15-21 · Lc 15:28-32 · Rm 12:17-21 · Gl 6:2-5 · Jó 2:7-10
 Sl 73:1-17 · Ez 18:23,32 · Ap 6:9-11 · Hb 4:16 · Rt 1:19-21
 Mt 18:21-35 · 2Sm 12:1-4 · Gn 4:8-10 · Lc 17:3-4 · 2Sm 12:15-24
 Sl 42:1-11 · Is 43:1-2 · 2Co 4:7-9 · 1Sm 30:3-7 · Gn 21:14-19
+1Rs 19:1-10,18 · Mq 7:8 · Sl 32:6-7 · Mt 26:36-41 · 2Rs 4:18-30
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -151,6 +154,7 @@ Sl 42:1-11 · Is 43:1-2 · 2Co 4:7-9 · 1Sm 30:3-7 · Gn 21:14-19
 - ALERTA Sem 39 domingo: retomar também o envelope da Sem 29 (D201).
 - sem destino: Jo 4:17-18 'disseste bem/com verdade' (destino vencido) · Mt 18:25 mulher e filhos vendidos pela dívida do homem
 - ALERTA Sem 34 domingo: retomar o mapa das lembranças (D215).
+- GASTAS na Sem 32: Mq 7:8 (D220); Sl 32 esconderijo (D221).
 
 ## Progresso
-Semanas 1-31 concluídas. Próxima: Semana 32 (1Rs 19:1-9 · a sunamita 2Rs 4:18-26).
+Semanas 1-32 concluídas. Próxima: Semana 33 (Hc 1:1-4 e 2:1 · Ana antes da resposta 1Sm 1:1-8).

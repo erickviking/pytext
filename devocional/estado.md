@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D158 destinatário deslocado · D159 duas verdades simultâneas · D160 contagem · D162 alternativas descartadas · D163 categoria contra conta · D164 a fala substituída · D165 inversão de sujeito · D166 ordem interna da frase · D167 pergunta reaberta
+D165 inversão de sujeito · D166 ordem interna da frase · D167 pergunta reaberta · D169 escopo da pergunta · D170 duas verdades simultâneas · D171 troca de eixo · D172 paralelo incompleto · D173 categoria contra conta · D174 gesto antes da fala
 
 ## Contagem de movimentos no bloco corrente
-Bloco 6 (Sem 22-25): categoria 2 · fala substituída 2 · inversão 2 · ordem interna 2 · gesto 1 · troca 1 · ausente 1 · escopo 1 · paralelo 1 · destinatário 1 · duas verdades 1 · contagem 1 · alternativas 1 · pergunta reaberta 1
+Sem 26 (travessia, conta à parte do Bloco 6): nenhum uso ainda. (Bloco 6 fechou com categoria 3; demais ≤2.)
 
 ## Registros (últimas entradas)
-D162 contemplação · D163 confronto · D164 descanso · D165 consolo · D166 esperança · D167 celebração · D168 gratidão
-ALERTA: Bloco 6: 1 confronto por semana em todas as semanas (compensar Bloco 5).
+D169 esperança · D170 descanso · D171 confronto · D172 consolo · D173 contemplação · D174 celebração · D175 gratidão
+Acumulado confronto Sem 4-25: 23/152 (15%). Manter 1 por semana.
 
 ## Retomada nomeada
-Bloco 6: retomada nomeada gasta (D149).
-Costuras Sem 24: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex pergunta reaberta · sáb retomada sem citar.
+Travessia Sem 26: retomada nomeada disponível (travessia abre ciclo novo de leitura; usar na terça).
+Costuras Sem 25: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 24 terça = verbo pendurado; Sem 25 terça: retomada sem citar ou pergunta reaberta).
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
@@ -57,6 +57,7 @@ D141 Mt 13:31-33 paralelo assimétrico: mostarda termina visível (aves), fermen
 D148 Dn 6:6-10 v.6-9 só fala/escrita; v.10 resposta em gestos, janelas como sempre; fala de Daniel só no v.21 · D149 Dn 6:10b 'como costumava fazer antes': eixo de coragem para costume · D150 Dn 6:4-5 auditoria 'a respeito do reino' sem falta 'porque era fiel'; acusação passa da conta à categoria 'lei de seu Deus' · D151 Sl 55:17 três horários de queixa e gemido (fala esperada substituída); 'ele ouvirá' · D152 Lm 3:22-23 sujeito da rotina diária são as misericórdias; 'fidelidade' · D153 At 9:36,39 'que fazia' (costume); ausente nomeada pelas túnicas que as viúvas mostram; 'quando estava com elas'
 D155 Cl 3:23 'tudo quanto' amplia o escopo; 'para quem?' sai da casa do senhor humano; texto não abençoa escravidão (v.25) · D156 Cl 3:22 ὀφθαλμοδουλία serviço de olho; paralelo não se completa com outro olho, vai ao coração · D157 Gn 2:15 Deus primeiro sujeito (tomou, pôs), depois lavrar e guardar; trabalho antes da queda · D158 Ml 3:14-16 'é inútil' registrado; conversa entre próximos ouvida por Deus; livro de memória · D159 1Ts 4:11 φιλοτιμεῖσθαι ambição cujo objeto é viver quieto · D160 Jo 12:2 'e Marta servia', três palavras sem queixa x Lc 10
 D162 1Co 9:26 corre/luta definidos pelas formas descartadas (lugar incerto, socos no ar): energia sem alvo · D163 1Co 9:25 atletas já têm domínio próprio por coroa perecível; categoria do prêmio, não conta do esforço · D164 Mc 1:37-38 'Todos te buscam' respondido com 'para isso eu vim'; oração no escuro dá clareza · D165 Fp 3:12 'fui alcançado' antes de 'alcançar'; recomeçar a resposta, não a pertença · D166 Is 40:31 ordem descendente asas/correr/caminhar: promessa mais alta é caminhar · D167 Pv 31:10,13-19 'quem a encontrará?' respondida com verbos e 'mãos'; mão na roca
+D169 1Co 4:2 escopo da exigência do guardião: só 'fiel'; v.5 oculto trazido à luz · D170 1Co 4:4 'não me sinto culpável' + 'nem por isso estou justificado'; três tribunais fechados · D171 Lc 16:12 eixo pouco/muito trocado por alheio/próprio · D172 2Co 4:16 só a renovação tem calendário ('a cada dia'); desgaste sem ritmo · D173 Pv 4:23 coração fora da lista do que se guarda; fonte de onde sai o resto · D174 Rt 4:16 vizinhas falam, Noemi só gesto: colo e ama
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -79,6 +80,7 @@ D141 ao misturar algo na cozinha, dizer 'O que some é o que faz o pão' · D145
 D148 ligar uma frase de oração a um gesto diário já existente · D152 7 dias ao acordar, antes do celular: sentar, pés no chão, respirar, dizer 'Elas se renovam a cada manhã'
 D155 antes da tarefa mais sem graça, dizer 'Isto também é para ti' · D159 tarefa manual adiada, inteira, em silêncio, dizendo 'Para o Senhor', sem contar
 D162 dizer em uma frase para onde vai algo intenso e sem rumo · D166 caminhar 20 min sábado e domingo sem meta, dizendo Is 40:31b
+D169 tocar algo confiado e dizer 'Exige-se que eu seja fiel' · D173 fechar por 2 dias uma fonte que turva o coração
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -101,6 +103,7 @@ Mt 13:31-33 · 1Co 3:5-7 · 1Rs 18:41-45 · At 16:13-15
 Dn 6:3-11 · Sl 55:16-17 · Lm 3:21-24 · At 9:36-42
 Cl 3:22-25 · Gn 2:15 · Ml 3:14-16 · 1Ts 4:11-12 · Jo 12:1-3
 1Co 9:24-27 · Mc 1:32-38 · Fp 3:12-14 · Is 40:29-31 · Pv 31:13-19
+1Co 4:1-5 · Lc 16:10-12 · 2Co 4:16-18 · Pv 4:20-23 · Rt 4:13-17
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -126,4 +129,4 @@ Cl 3:22-25 · Gn 2:15 · Ml 3:14-16 · 1Ts 4:11-12 · Jo 12:1-3
 - sem destino: אֵשֶׁת־חַיִל 'mulher de força' (Pv 31:10; Rt 3:11)
 
 ## Progresso
-Semanas 1-24 concluídas. Próxima: Semana 25 (1Co 4:1-2 · Noemi Rt 4:13-17), fim do Bloco 6.
+Semanas 1-25 concluídas (Bloco 6 fechado). Próxima: Semana 26 TRAVESSIA (Mt 7:24-27 + 1Co 3:11-15 · Safira At 5:1-11).

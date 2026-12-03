@@ -191,7 +191,7 @@ nenhuma.
 
 NOTA: reserva usada: 1Sm 25:16 "muro de dia e de noite (proteção nomeada só depois)", GUARDADA para Sem 19. Retirar da lista.
 NOTA: 1 Samuel 25:14-19 já foi texto usado no Bloco 1 (Abigail, Sem 4); reuso com chave nova (v.16), como previsto na reserva.
-REVISOR: comparar com a entrada de Abigail do Bloco 1 e confirmar que a chave do muro não foi usada lá.
+NOTA: a entrada de Abigail do Bloco 1 cita o v.16 dentro da ordem da fala do criado (fatos antes do perigo) e menciona "trabalho de muralha". A chave de D129 é a reservada: o bem escondido nomeado só depois, e por quem recebeu. REVISOR confirmar que não há paráfrase.
 TRADUCAO: v.15 "que convivido com eles"; v.17 "quem podia falar-lhe". Mantido.
 NOTA: a entrada não sugere que os homens de Davi eram desinteressados (eles pediram comida depois); trata só o testemunho do criado.
 

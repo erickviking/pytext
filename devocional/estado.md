@@ -19,19 +19,19 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D60 inversão de sujeito · D61 destinatário deslocado · D62 categoria contra conta · D64 troca de eixo · D65 o ausente nomeado · D66 escopo da pergunta · D67 a fala substituída · D68 paralelo incompleto · D69 pergunta reaberta
+D67 a fala substituída · D68 paralelo incompleto · D69 pergunta reaberta · D71 alternativas descartadas · D72 duas verdades simultâneas · D73 inversão de sujeito · D74 contagem · D75 gesto antes da fala · D76 destinatário deslocado
 
 ## Contagem de movimentos no bloco corrente
-Bloco 3 (Sem 9-12): contagem 1 · ordem interna 1 · duas verdades 1 · inversão de sujeito 1 · destinatário deslocado 1 · categoria contra conta 1 · troca de eixo 1 · ausente nomeado 1 · escopo da pergunta 1 · fala substituída 1 · paralelo incompleto 1 · pergunta reaberta 1
+Bloco 3 (Sem 9-12): contagem 2 · ordem interna 1 · duas verdades 2 · inversão de sujeito 2 · destinatário deslocado 2 · categoria contra conta 1 · troca de eixo 1 · ausente nomeado 1 · escopo da pergunta 1 · fala substituída 1 · paralelo incompleto 1 · pergunta reaberta 1 · alternativas descartadas 1 · gesto antes da fala 1
 
 ## Registros (últimas entradas)
-D64 confronto · D65 contemplação · D66 esperança · D67 consolo · D68 celebração · D69 confronto · D70 gratidão
+D71 confronto · D72 contemplação · D73 esperança · D74 descanso · D75 celebração · D76 lamento · D77 adoração
 
 ## Retomada nomeada
 Bloco 3: retomada nomeada gasta (D58).
-Costuras Sem 10: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
+Costuras Sem 11: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 10 terça = retomada sem citar; Sem 11 terça: verbo pendurado ou pergunta reaberta).
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 11 terça = verbo pendurado; Sem 12 terça: retomada sem citar ou pergunta reaberta).
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
@@ -41,6 +41,7 @@ D43 1Sm 16:6-7,1 o profeta erra primeiro; 'rejeito' repete Saul · D44 1Sm 16:13
 D50 Ef 1:4-7 adoção antes do perdão na ordem da frase; 'bom prazer' · D51 Ef 1:14 arrabōn: quem dá o sinal é Deus · D52 Gn 11:4-5,9 torre para o céu, Deus desce para ver; nome recebido de fora · D53 Sl 27:10 pai e mãe nomeados, SENHOR recolhe no lugar do abandono · D54 Ef 1:6 aceitos 'no Amado' · D55 Jo 4:20-26 onde/quem: 'Eu sou, o que fala contigo'
 D57 Tg 1:23-25 os dois olham; um saiu, outro persevera · D58 Tg 1:25 bendito 'no' que fizer (esfera do ato) · D59 Ez 33:31-32 cantor de bela voz; gostam e não praticam · D60 Fp 2:12-13 Deus opera o querer e o agir · D61 Tg 1:22 o engano de quem só ouve é contra si mesmo · D62 1Rs 17:9,13,15 viúva nomeada sustentadora; 'faze como disseste'; fez antes do sinal
 D64 Lc 5:2,5 redes já lavadas; 'pela tua palavra' sem informação nova · D65 Lc 5:8 'Simão Pedro' só no chão · D66 Ec 11:4-6 não saber como razão para semear · D67 Sl 37:24 'quando cai'; a mão que sustenta · D68 Lc 5:4-7 'vai' singular / 'lançai' plural; companheiros chamados · D69 Jz 4:6-9 'não te mandou?' ordem já dada; 'irei contigo'; levantando-se foi
+D71 2Rs 5:11-13 'eu dizia comigo': cena ensaiada e rios de Damasco descartados; a ordem é pequena, não difícil · D72 2Rs 5:13 'meu pai' + correção na mesma frase · D73 Zc 4:10 quem se alegra com o prumo são os olhos do SENHOR · D74 Mc 4:28 erva, espiga, grão: a erva é 'primeiro' · D75 2Rs 5:14 só gestos, sem fala; sete sem resultado intermediário · D76 2Rs 5:2-3 frase à patroa; menina pequena / carne de menino
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -49,6 +50,7 @@ D43 olhar foto de infância 1 min e dizer v.7b · D47 não começar refeição s
 D50 olhar uma conquista e dizer 'filha eu não conquistei' · D54 entregar algo sem perguntar se ficou bom
 D57 dizer em voz alta algo ouvido e não feito · D61 fazer a primeira parte (até 1h) do que foi dito na segunda
 D64 abrir 1 min arquivo/foto de projeto encerrado · D68 pedir companhia a uma pessoa para começar algo
+D71 dizer em voz alta 'Eu dizia comigo que seria assim:' · D75 fazer coisa pequena 3x (sex-dom) sem anunciar
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -57,6 +59,7 @@ Jz 6:11-16 · Is 62:2-4 · 2Co 12:8-9 · Js 2:1,8-14
 Ef 1:3-14 · Gn 11:1-9 · Sl 27:7-10 · Jo 4:16-26
 Tg 1:22-25 · Ez 33:30-33 · Fp 2:12-13 · 1Rs 17:8-16
 Lc 5:1-11 · Ec 11:1-6 · Sl 37:23-24 · Jz 4:4-10
+2Rs 5:1-14 · Zc 4:8-10 · Mc 4:26-29
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -79,4 +82,4 @@ Lc 5:1-11 · Ec 11:1-6 · Sl 37:23-24 · Jz 4:4-10
 - Sem 12: 1Rs 17:12 'Vive o SENHOR Deus teu' x Rt 1:16
 
 ## Progresso
-Semanas 1-10 concluídas. Próxima: Semana 11.
+Semanas 1-11 concluídas. Próxima: Semana 12 (Gn 12:1-5 · Rute 1:14-18), fim do Bloco 3.

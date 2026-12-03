@@ -104,7 +104,7 @@ Tiago não condena o plano. Condena o eixo dele. Tudo gira em torno do "nós": i
 
 Então vem a pergunta: o que é a vossa vida? E a resposta dói. Um vapor. Como a fumaça da panela, que sobe, aparece um instante e some.
 
-Não há como ler isso sem um aperto. Pense em quem você perdeu cedo demais. Nos planos que ficaram pela metade. Na sua própria pressa diante do tempo que passa. Tiago não suaviza nada disso.
+Pense em quem você perdeu cedo demais. Nos planos que ficaram pela metade. Na sua própria pressa diante do tempo que passa. Tiago não suaviza nada disso.
 
 Mas ele não termina no vapor. O versículo 15 muda o centro da frase: se o Senhor quiser. A vida continua curta. Os planos continuam: faremos isso ou aquilo. Mas agora giram em outro eixo. O "faremos" depende do "se o Senhor quiser".
 

@@ -19,21 +19,21 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D260 categoria contra conta · D261 inversão de sujeito · D262 destinatário deslocado · D263 contagem · D264 ordem interna da frase · D265 gesto antes da fala · D267 troca de eixo · D268 duas verdades simultâneas · D269 categoria contra conta · D270 paralelo incompleto · D271 o ausente nomeado · D272 escopo da pergunta
+D267 troca de eixo · D268 duas verdades simultâneas · D269 categoria contra conta · D270 paralelo incompleto · D271 o ausente nomeado · D272 escopo da pergunta · D274 inversão de sujeito · D275 ordem interna da frase · D276 contagem · D277 a fala substituída · D278 alternativas descartadas · D279 o ausente nomeado
 
 ## Contagem de movimentos no bloco corrente
-Bloco 10 (Sem 40-43): nenhum ainda. (Travessia 39 fechada: ver paradas/parada-travessia-39.md, briefing do Ciclo 4)
+Bloco 10 (Sem 40-43): inversão 1 · ordem interna 1 · contagem 1 · fala substituída 1 · alternativas 1 · ausente nomeado 1
 
 ## Registros (últimas entradas)
-D267 gratidão · D268 esperança · D269 consolo · D270 descanso · D271 celebração · D272 adoração · D273 contemplação
-Travessia 39 sem confronto. Acumulado: 30/250 (12%). Ciclo 4: até 2 confrontos por semana, nunca seguidos.
+D274 contemplação · D275 gratidão · D276 confronto · D277 consolo · D278 esperança · D279 celebração · D280 adoração
+Sem 40: 1 confronto (D276). Acumulado: 31/257 (12%).
 
 ## Retomada nomeada
-Bloco 10: retomada nomeada livre (usar na terça da Sem 40).
-Costuras Sem 39: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
+Bloco 10: retomada nomeada gasta (D275).
+Costuras Sem 40: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex pergunta reaberta · sáb verbo pendurado.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 40 terça = retomada nomeada do bloco).
-CICLO 4: sem a linha REVISOR do Ciclo 3; ver paradas/parada-travessia-39.md.
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 41 terça livre entre as três).
+CICLO 4: sem a linha REVISOR do Ciclo 3; até 2 confrontos por semana; ver paradas/parada-travessia-39.md.
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
@@ -73,6 +73,7 @@ D246 At 21:12,14 'não subas' substituído por 'Faça-se a vontade do Senhor', s
 D253 Dn 3:17-18 'pode nos livrar... livrará' + 'e se não': a frase continua sem o livramento · D254 Dn 3:15-17 pergunta de poder ('quem vos livrará?') respondida com pertença ('a quem servimos'); 'não necessitamos de responder' · D255 Jó 13:15 'nele esperarei' + 'porém defenderei meus caminhos diante dele' · D256 Hb 11:32-39 livrados com nome; 'e outros' sem nome; 'o mundo não era digno deles' · D257 Sl 23:4 eixo do lugar para a presença; 'ele' (v.1-3) vira 'tu' no vale · D258 Et 1:12,16-18 Vasti sem fala; Memucã põe palavras na boca de todas as mulheres
 D260 Lc 18:5,7 viúva como incômodo para o juiz x 'seus escolhidos' para Deus; contraste, não comparação · D261 Lc 18:8b a dúvida passa de Deus ('fará justiça') para nós ('achará fé?') · D262 Lc 11:5-8 três pães pedidos para 'um amigo meu' ausente; persistência por outro · D263 Mt 26:42-44 três orações, a última 'dizendo as mesmas palavras'; o cálice não passa · D264 Is 62:6-7 'eu pus guardas' antes de 'nem deis descanso a ele' · D265 Mt 15:25,27 prostrou-se antes de falar; 'Senhor, socorre-me'; 'Sim, Senhor'; as migalhas
 D267 2Co 1:4 o 'para que' colado na consolação, não na aflição; eixo de 'para que sofri?' para 'para que fui consolada?' · D268 Lc 22:32,34 vai negar três vezes + a fé não vai faltar; 'quando te converteres' · D269 Sl 51:12-13 transgressor restaurado ensina transgressores (categoria, não conta) · D270 Is 50:4 língua dos instruídos depende do ouvido 'como aqueles que aprendem', todas as manhãs · D271 Ec 4:10 'ai daquele que está só... não há outro que o levante' · D272 Jo 11:26-27 'tu crês nisso?' respondido além do escopo: 'tu és o Cristo'
+D274 Êx 17:11 sujeito de 'prevalecia' alterna conforme a mão de Moisés, fora do campo · D275 Êx 17:12 pedra antes das mãos; 'firmeza' (אֱמוּנָה) até o pôr do sol, feita por outros · D276 Ez 22:30 'busquei um... a ninguém achei': um procurado, zero achado · D277 1Co 12:15,22 'não sou do corpo' desmentido; 'muito mais necessários' · D278 Js 24:15 alternativas nomeadas e descartadas; 'eu e minha casa'; 'hoje' · D279 2Tm 1:5 Loide e Eunice nomeadas numa carta que não é para elas; a fé 'habitou primeiro'
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -110,6 +111,7 @@ D246 dizer o nome de uma decisão em que tem dito 'não' e 'Faça-se a vontade d
 D253 completar 'O meu Deus pode me livrar de ___. E, se não, eu não vou ___' · D257 ir ao lugar do vale (se seguro) e dizer 'Ainda que eu ande por aqui, tu estás comigo'
 D260 dizer o pedido de justiça numa frase curta e 'Eu volto porque tu me ouves' · D264 SENTINELA 7 dias: oração curta por uma causa coletiva, ao acordar e antes de dormir (até a quinta da Sem 39)
 D267 dizer 'Eu fui consolada' e 'Isso não é só meu' · D271 DESAFIO DE TRAVESSIA: ser a pessoa para a chuva de outra mulher até o fim do Ciclo 4 (retomar no domingo da Sem 52)
+D274 erguer as mãos 1 min dizendo o nome de quem luta no vale · D278 primeiro passo de uma decisão adiada da qual outros dependem
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -147,6 +149,7 @@ At 21:10-15 · At 20:22-24 · At 9:23-25 · Sl 56:3-4,8 · Pv 31:1,8-9 · Et 4:1
 Dn 3:13-18 · Jó 13:15-16 · Hb 11:32-40 · Sl 23:1-4 · Et 1:10-19
 Lc 18:1-8 · Lc 11:5-8 · Mt 26:42-44 · Is 62:6-7 · Mt 15:21-27
 2Co 1:3-7 · Lc 22:31-34 · Sl 51:10-13 · Is 50:4 · Ec 4:9-12 · Jo 11:17-27
+Êx 17:8-13 · Ez 22:30 · 1Co 12:14-22 · Js 24:14-15 · 2Tm 1:3-7
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -185,4 +188,4 @@ Lc 18:1-8 · Lc 11:5-8 · Mt 26:42-44 · Is 62:6-7 · Mt 15:21-27
 - sem destino: At 21:9 quatro filhas de Filipe que profetizavam (candidata Bloco 10 ou Sem 51).
 
 ## Progresso
-Semanas 1-39 concluídas (Ciclo 3 fechado). Próxima: Semana 40 (Êx 17:8-13 · Eunice e Loide 2Tm 1:3-7); abre o Ciclo 4 e o Bloco 10.
+Semanas 1-40 concluídas. Próxima: Semana 41 (2Tm 2:1-7 · Priscila At 18:24-28); reserva Gn 18:13.

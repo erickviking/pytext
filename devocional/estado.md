@@ -19,21 +19,22 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D284 categoria contra conta · D285 contagem · D286 ordem interna da frase · D288 inversão de sujeito · D289 o ausente nomeado · D290 duas verdades simultâneas · D291 escopo da pergunta · D292 troca de eixo · D293 a fala substituída
+D291 escopo da pergunta · D292 troca de eixo · D293 a fala substituída · D295 paralelo incompleto · D296 pergunta reaberta · D297 categoria contra conta · D298 ordem interna da frase · D299 contagem · D300 duas verdades simultâneas
 
 ## Contagem de movimentos no bloco corrente
-Bloco 10 (Sem 40-43): inversão 2 · ordem interna 2 · contagem 2 · fala substituída 2 · ausente nomeado 2 · troca de eixo 2 · alternativas 1 · destinatário 1 · gesto 1 · categoria 1 · duas verdades 1 · escopo 1 (livres: paralelo incompleto, pergunta reaberta)
+Bloco 11 (Sem 44-47): nenhum movimento usado ainda. (Bloco 10 fechado: ordem 3 · contagem 3 · demais 1-2; ver paradas/parada-bloco-10.md)
 
 ## Registros (últimas entradas)
-D288 confronto · D289 contemplação · D290 adoração · D291 consolo · D292 esperança · D293 lamento · D294 descanso
-Sem 42: 1 confronto (D288). Acumulado: 33/271 (12%).
+D295 esperança · D296 confronto · D297 adoração · D298 consolo · D299 celebração · D300 gratidão · D301 descanso
+Sem 43: 1 confronto (D296). Acumulado: 34/278 (12%). Bloco 10 teve só 1 lamento; trazer lamento ao Bloco 11.
 
 ## Retomada nomeada
-Bloco 10: retomada nomeada gasta (D275).
-Costuras Sem 42: ter verbo pendurado · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb pergunta reaberta.
+Bloco 11: retomada nomeada disponível (terça da Sem 44).
+Costuras Sem 43: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 43 terça: retomada sem citar ou pergunta reaberta).
+REGRA PRÁTICA: ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior.
 CICLO 4: sem a linha REVISOR do Ciclo 3; até 2 confrontos por semana; ver paradas/parada-travessia-39.md.
+DOMÍNIOS a levar ao Bloco 11: corpo, explicação e sentido (zero no Bloco 10).
 FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md.
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
@@ -76,6 +77,7 @@ D267 2Co 1:4 o 'para que' colado na consolação, não na aflição; eixo de 'pa
 D274 Êx 17:11 sujeito de 'prevalecia' alterna conforme a mão de Moisés, fora do campo · D275 Êx 17:12 pedra antes das mãos; 'firmeza' (אֱמוּנָה) até o pôr do sol, feita por outros · D276 Ez 22:30 'busquei um... a ninguém achei': um procurado, zero achado · D277 1Co 12:15,22 'não sou do corpo' desmentido; 'muito mais necessários' · D278 Js 24:15 alternativas nomeadas e descartadas; 'eu e minha casa'; 'hoje' · D279 2Tm 1:5 Loide e Eunice nomeadas numa carta que não é para elas; a fé 'habitou primeiro'
 D281 2Tm 2:2 quatro elos; o destino do ensino é 'outros', o quarto elo · D282 2Tm 2:7 três imagens sem explicação; 'considera'; o eixo do entendimento passa a quem considera e ao Senhor · D283 Jo 13:4-5,12,15 sete gestos antes da primeira palavra; 'como eu vos fiz' · D284 Mc 6:37,41 tarefa devolvida; pão 'aos seus discípulos, para que os pusessem diante deles': formar doze x alimentar cinco mil · D285 Dt 6:7 quatro momentos comuns, nenhuma aula; v.6 primeiro no coração · D286 At 18:26 ouviram, tomaram-no consigo, explicaram mais detalhadamente
 D288 1Sm 3:13 'pela perversidade que ele conhecia': sujeito passa dos filhos ao pai; כהה refrear / olhos que escurecem (3:2) · D289 1Sm 2:23-25 Eli fala sem decidir; o ato ausente nomeado em 3:13; 2:29 'para vos engordardes' · D290 1Co 5:7 'limpai' e 'sois de fato sem fermento' na mesma frase; busca do fermento antes da Páscoa · D291 Gl 6:1 'quem sou eu?' mudada para 'como restauro?'; fraqueza dentro da instrução; καταρτίζω · D292 Ct 2:15 o motivo é a vinha em flor, não o tamanho da raposa · D293 1Rs 21:3,6,10 fala de Nabote trocada duas vezes; 'guarde-me o SENHOR' vira 'blasfemaste a Deus'
+D295 Mc 10:45 par 'ser servido / servir' quebrado por 'e dar sua vida em resgate' · D296 Mc 10:36 x 10:51 mesma pergunta reaberta; os que veem pedem lugar, o cego pede vista · D297 Lc 15:22 anel (selo) sem descrição de cargo; autoridade como ponto de partida do serviço · D298 Gl 5:13 liberdade antes do serviço; 'uns aos outros'; 'como a ti mesmo' · D299 At 6:5 sete nomes gregos; o último com endereço · D300 Rm 16:1-2 διάκονος e προστάτις na mesma mulher
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -116,6 +118,7 @@ D267 dizer 'Eu fui consolada' e 'Isso não é só meu' · D271 DESAFIO DE TRAVES
 D274 erguer as mãos 1 min dizendo o nome de quem luta no vale · D278 primeiro passo de uma decisão adiada da qual outros dependem
 D281 dizer em voz alta o nome de quem poderia aprender algo que só você sabe fazer · D285 ensinar algo a alguém mais nova em três passos (eu faço, fazemos juntas, você faz)
 D288 um minuto de silêncio perguntando a Deus o que você sabe e deixa continuar · D292 escrever a área que floresce e uma raposinha; um gesto concreto contra ela
+D295 dizer a Deus o nome de alguém sob sua autoridade e perguntar em que servi-la · D299 oferecer ajuda específica com dia e hora a alguém em tempo difícil, e cumprir
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -156,6 +159,7 @@ Lc 18:1-8 · Lc 11:5-8 · Mt 26:42-44 · Is 62:6-7 · Mt 15:21-27
 Êx 17:8-13 · Ez 22:30 · 1Co 12:14-22 · Js 24:14-15 · 2Tm 1:3-7
 2Tm 2:1-7 · Jo 13:4-5,12-15 · Mc 6:35-41 · Dt 6:6-7 · At 18:24-28
 1Sm 3:11-14 · 1Sm 2:22-25,29 · 1Co 5:6-8 · Gl 6:1-2 · Ct 2:15 · 1Rs 21:1-16
+Mc 10:35-45,51-52 · Lc 15:20-22 · Gl 5:13-14 · At 6:1,5-6 · Rm 16:1-2
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -165,7 +169,7 @@ Lc 18:1-8 · Lc 11:5-8 · Mt 26:42-44 · Is 62:6-7 · Mt 15:21-27
 - Sem 30: partícula de Natã 2Sm 12 ligando à lista do v.7
 - Sem 32 ou 34: Mq 7:8 luz dada no escuro; Sl 32 esconderijo com Deus como sujeito (Sem 32)
 - Sem 39: Lc 15:24b "começaram a se alegrar"
-- Sem 43: anel sem descrição de cargo (Lc 15:22)
+- GASTA D297: anel sem descrição de cargo (Lc 15:22)
 - Sem 44: Tg 4:14 vapor
 - SEM DESTINO (Sem 41 não a acolheu): Gn 18:13 fala de Sara reportada sem a parte sobre Abraão
 - sem destino: 1Jo 1:9 fiel e justo
@@ -194,4 +198,4 @@ Lc 18:1-8 · Lc 11:5-8 · Mt 26:42-44 · Is 62:6-7 · Mt 15:21-27
 - sem destino: At 21:9 quatro filhas de Filipe que profetizavam (candidata Bloco 10 ou Sem 51).
 
 ## Progresso
-Semanas 1-42 concluídas. Próxima: Semana 43 (Mc 10:35-45 · Febe Rm 16:1-2; reserva Lc 15:22); fecha Bloco 10.
+Semanas 1-43 concluídas. Bloco 10 fechado. Próxima: Semana 44 (1Cr 22:5-16 · rainha de Sabá 1Rs 10:1-9; reserva Tg 4:14).

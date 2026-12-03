@@ -59,7 +59,7 @@ Senhor, eu sei de coisas que tenho deixado passar. Não deixa meus olhos se acos
 
 **Bloco C**
 
-1 Samuel 3:13 · כִהָה (kihah), piel de כהה: "refrear, conter"; a mesma raiz em 3:2 (כֵהוֹת, olhos que "começavam a escurecer"). Status: PENDENTE.
+כִהָה | kihâ | verbo, piel de כהה, 1 Samuel 3:13 (BLIVRE "repreendeu"); mesma raiz em 3:2 (כֵהוֹת, olhos que escurecem) | refrear, conter; no qal, enfraquecer, escurecer | HALOT s.v. כהה | a definir | PENDENTE
 
 **Bloco D**
 
@@ -238,7 +238,7 @@ Senhor, eu sei que também sou fraca. Que isso me torne mansa, e não muda. Ensi
 
 **Bloco C**
 
-Gálatas 6:1 · καταρτίζετε (katartizete), de καταρτίζω: "pôr em ordem, consertar"; usado para redes (Mt 4:21) e, na literatura médica grega, para reduzir fraturas. Status: PENDENTE.
+καταρτίζω | katartízō | verbo, Gálatas 6:1 (BLIVRE "restaurai"); Mt 4:21 (consertar redes) | pôr em ordem, consertar, restaurar; uso médico para reduzir fratura | BDAG s.v. καταρτίζω | a definir | PENDENTE
 
 **Bloco D**
 

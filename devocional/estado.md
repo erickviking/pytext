@@ -1,0 +1,57 @@
+# ESTADO DE PRODUÇÃO · Devocional Nascidas para Protagonizar
+(arquivo vivo; atualizar ao fim de cada semana. Releia isto + especificacao/ após qualquer compactação)
+
+## Regras operacionais resumidas (00-CORRECOES + 03-TAXONOMIAS vencem)
+- Tradução: BLIVRE via ./bib.py LIVRO CAP V1 V2 (nunca reescrever; erro tipográfico -> TRADUCAO no Bloco D).
+- Esqueletos: A seg-sex (LEITURA, ÂNCORA, corpo gancho→caminhada→espelho→chave, fecho, ORAÇÃO); B sábado (sem oração, termina em pergunta); C domingo (VERSÍCULO RETOMADO, texto curto, TRÊS PERGUNTAS, sem chave/box/tarefa).
+- Seg: âncora por movimentos, ação de 1 minuto (EVITAR "escreva uma linha" - segunda virando formulário; variar). Ter: escava 1 versículo. Qua: texto paralelo em contraste. Qui: objeção forte + cuidados sensíveis. Sex: exposição curta, desafio longo, uma coisa só. Sáb: mulher designada, sem desfecho de recompensa. Dom: volta à âncora, 3ª pergunta aponta para fora (se sexta foi relacional, registra o que aconteceu; senão reconhecimento/o que impede, sem cobrar).
+- Box original: ter-qui 0-1; seg/sex/sáb 0-2; dom 0. "Neste versículo, a palavra comunica". Argumento sobre a palavra original. [CONFERIR léxico] + linha Bloco C status PENDENTE.
+- Um espelho por entrada. Uma chave por entrada; sobra -> RESERVA com destino. "nós" só se a autora está na falha.
+- Registros: ≥3 por semana, ≤2 confrontos, nunca 2 confrontos seguidos (critério 11) / nunca 3 seguidos no fluxo; domingo nunca confronto.
+- Movimento canônico (lista fechada 14): contagem · duas verdades simultâneas · ordem interna da frase · inversão de sujeito · alternativas descartadas · categoria contra conta · a fala substituída · o ausente nomeado · troca de eixo · escopo da pergunta · paralelo incompleto · gesto antes da fala · pergunta reaberta · destinatário deslocado.
+  Não repetir em janela de 7 entradas consecutivas (domingos não contam); máx 3 por bloco. Bloqueio: duas verdades simultâneas suspenso até Semana 9.
+- Domínios (lista fechada 11): dinheiro e negócio · corpo · tempo · filhos · casamento · casa · igreja e comunidade · amizade e confidência · autoimagem · vida devocional · explicação e sentido. Não repetir na semana; máx 2 dinheiro.
+- Costuras (6): retomada nomeada (1 por bloco, de preferência 1ª semana) · retomada sem citar · abertura pela objeção · verbo pendurado · contraste direto · pergunta reaberta. Não repetir na semana; não abrir 2 semanas seguidas com a mesma forma (terça).
+- Vocabulário nível 1/2: evitar; justificar no Bloco D. "Você nasceu para" proibido no miolo. Usar "-" em vez de travessão longo.
+- Bloco B: 18 campos: dia | semana | ciclo | movimento | tema semanal | função do dia | registro dominante | passagem | âncora | conexão com segunda | chave textual | ação | duração da ação | mulher | movimento retórico | domínio do espelho | movimento retorico canonico | dominio canonico
+- Travessias (13, 26, 39, 52): seg olha para trás; sex desafio que ultrapassa o fim de semana (entrada no ciclo seguinte); dom retoma a pergunta do ciclo.
+- Ciclo 3: 4 distinções em todas as entradas; marcar para leitura crítica humana. Semana 30 ⚠: Bate-Seba como quem sofreu o dano.
+- Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
+
+## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
+D22 inversão de sujeito · D23 ordem interna da frase · D24 categoria contra conta · D25 troca de eixo · D26 destinatário deslocado · D27 a fala substituída
+
+## Contagem de movimentos no bloco corrente
+(Bloco 2 começa na Semana 5 - zerado)
+
+## Registros (últimas entradas)
+D22 confronto · D23 contemplação · D24 esperança · D25 consolo · D26 celebração · D27 lamento · D28 descanso
+
+## Retomada nomeada
+Bloco 1: gasta (D2). Bloco 2: disponível.
+
+## Chaves já usadas (resumo; não repetir nem parafrasear)
+D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
+
+## Ações já pedidas
+D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver
+
+## Textos já usados (não repetir texto novo entre dias)
+Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15
+
+## Reservas GUARDADAS (destino)
+- Dia 365: frase de fecho "Onde você está de verdade hoje"
+- Sem 19: 1Sm 25:16 muro de dia e de noite (proteção nomeada só depois)
+- Sem 27: Jonas 1:11-12; Ez 18:1-4 uvas verdes
+- Sem 28: Gn 50:20 (protegido); Lc 15:30,32 "este teu filho"/"este teu irmão"
+- Sem 29: Ez 18:23,32 prazer que Deus não tem; Hb 4:16 "no tempo adequado"
+- Sem 30: partícula de Natã 2Sm 12 ligando à lista do v.7
+- Sem 32 ou 34: Mq 7:8 luz dada no escuro; Sl 32 esconderijo com Deus como sujeito (Sem 32)
+- Sem 39: Lc 15:24b "começaram a se alegrar"
+- Sem 43: anel sem descrição de cargo (Lc 15:22)
+- Sem 44: Tg 4:14 vapor
+- Semana de casamento / Sem 41: Gn 18:13 fala de Sara reportada sem a parte sobre Abraão
+- sem destino: 1Jo 1:9 fiel e justo
+
+## Progresso
+Semanas 1-4 concluídas (Bloco 1). Próxima: Semana 5.

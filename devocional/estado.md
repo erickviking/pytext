@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D110 o ausente nomeado · D111 pergunta reaberta · D113 contagem · D114 inversão de sujeito · D115 paralelo incompleto · D116 escopo da pergunta · D117 ordem interna da frase · D118 alternativas descartadas
+D117 ordem interna da frase · D118 alternativas descartadas · D120 categoria contra conta · D121 troca de eixo · D122 a fala substituída · D123 duas verdades simultâneas · D124 o ausente nomeado · D125 gesto antes da fala
 
 ## Contagem de movimentos no bloco corrente
-Bloco 4 fechado (paradas/parada-bloco-04.md). Bloco 5 (Sem 18-21): zerado.
+Bloco 5 (Sem 18-21): categoria contra conta 1 · troca de eixo 1 · fala substituída 1 · duas verdades 1 · ausente nomeado 1 · gesto antes da fala 1
 
 ## Registros (últimas entradas)
-D113 confronto · D114 contemplação · D115 esperança · D116 consolo · D117 celebração · D118 esperança · D119 descanso
-Acumulado confronto (Sem 4-17): 17/96 = 18%. Manter no máximo 1 por semana, às vezes 2.
+D120 esperança · D121 contemplação · D122 gratidão · D123 consolo · D124 celebração · D125 lamento · D126 descanso
 
 ## Retomada nomeada
-Bloco 5: retomada nomeada disponível (uma vez, na Semana 18).
-Costuras Sem 17: ter pergunta reaberta · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb retomada sem citar.
+Bloco 5: retomada nomeada gasta (D121).
+Costuras Sem 18: ter retomada nomeada · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 17 terça = pergunta reaberta).
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 18 terça = retomada nomeada).
+FLUXO: depois de cada semana rodar verificar.py semanas/semana-NN.md (confere versículos contra a BLIVRE).
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
@@ -49,6 +49,7 @@ D92 Ne 4:10 frase de Judá: conta verdadeira + sentença que vai além; desistê
 D99 Êx 18:14,18,19,22 dois 'sozinho' trocados por dois 'contigo'; carga muda de número de mãos, não de dono · D100 Êx 18:14-16 Moisés responde sobre a demanda e deixa o 'sozinho' sem resposta · D101 At 6:2-3 não servir às mesas e chamá-las 'importante tarefa' (gente cheia do Espírito) · D102 Nm 11:17 Deus toma do espírito sobre Moisés e põe nos 70; capacitação não é cópia · D103 Êx 18:19-23 delegar vem em 3º: orar, ensinar, escolher; persistir + povo em paz · D104 Êx 2:6-8 'dos hebreus' (sentença) -> 'ama das hebreias' (solução); ficou, falou, foi
 D106 Gl 6:9-10 dois kairos: tempo devido (da colheita, próprio) / oportunidade (de fazer o bem); aplauso x colheita · D107 Gl 6:7,9 'vós' vira 'nós' no cansaço · D108 1Sm 30:22-24 igual parte aos da bagagem; despojo é dado, não salário · D109 Hb 6:10 não aplauso, memória; 'continuais a servir' · D110 Gl 6:10 dois círculos; familiares da fé que não se enxergam · D111 Nm 27:1-4 cinco nomes; diante de todos; 'por que será tirado o nome' pelo pai antes de si
 D113 Ne 6:1-4 convite quando faltam as portas; mesma mensagem 4x, mesma resposta 4x · D114 Ne 6:16 inimigos reconhecem 'nosso Deus fizera'; 'edificamos' no meio x Deus no fim · D115 2Co 8:11 paralelo: ânimo no querer / o mesmo no completar · D116 Jo 17:4 'concluído a obra que me deste'; escopo dado, não todas as obras · D117 2Tm 4:7 lutei, terminei, guardei: terminar no meio da frase · D118 Jz 13:12-14 regra nova recusada; 'há de guardar tudo'; ela corre e traz o marido
+D120 Zc 4:6 não por força (חַיִל exército/riqueza) nem violência (כֹּחַ vigor): categoria espírito fora da conta · D121 Zc 4:9 'as mãos de Zorobabel' fundam e completam; prova da palavra numa obra comum · D122 Jo 6:9-11 'que é isto para tantos?' x 'havendo dado graças' pelos cinco enquanto cinco · D123 2Rs 4:2-3 botija + 'vasos não poucos' na mesma instrução; fim = suficiência · D124 Zc 4:7 grito final 'Graça! graça' (a palavra fora da conta) · D125 1Sm 1:12-15 lábios sem voz; Eli julga o gesto antes de ouvir; ela fala depois e come
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -64,6 +65,7 @@ D92 dizer em voz alta o nome de uma coisa largada no meio · D96 uma ação de m
 D99 circular na agenda uma tarefa que outro faria junto · D103 passar tarefa adiante: orar, ensinar fazendo junto, entregar, dizer quando voltar
 D106 tocar objeto de obra sem aplauso e dizer 'No tempo devido' · D110 agradecer pelo nome, com frase específica, a alguém de obra invisível
 D113 dizer 'Eu faço uma grande obra; não posso descer' diante de distração · D117 terminar uma coisa 90% pronta e escrever a data; não começar nada novo
+D120 dizer 'Não por força, nem por violência' ao medir começo pelo que falta · D124 comemorar um começo pequeno e dizer 'Isso é graça'
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -79,6 +81,7 @@ Ne 4:6-14 · Ag 1:2-9 · 1Rs 19:3-8 · Êx 2:1-4
 Êx 18:13-24 · At 6:1-4 · Nm 11:14-17 · Êx 2:4-10
 Gl 6:7-10 · 1Sm 30:21-25 · Hb 6:10 · Nm 27:1-7
 Ne 6:1-4,15-16 · 2Co 8:10-11 · Jo 17:1-4 · 2Tm 4:6-8 · Jz 13:8-14
+Zc 4:6-10 · Jo 6:5-11 · 2Rs 4:1-7 · 1Sm 1:9-18
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -103,4 +106,4 @@ Ne 6:1-4,15-16 · 2Co 8:10-11 · Jo 17:1-4 · 2Tm 4:6-8 · Jz 13:8-14
 - ALERTA Sem 21 (Mt 13:31-33) e Mc 4:26-29 (D74): não repetir 'erva, espiga, grão'.
 
 ## Progresso
-Semanas 1-17 concluídas (Blocos 1-4 + travessia 13). Próxima: Semana 18, Bloco 5 ENXERGAR (Zc 4:6-10 · Ana 1Sm 1:9-18).
+Semanas 1-18 concluídas. Próxima: Semana 19 (Mt 6:1-6 · Rute 2:1-12; reserva 1Sm 25:16).

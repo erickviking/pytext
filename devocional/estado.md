@@ -19,20 +19,20 @@
 - Decisão 11: sábado termina no gesto da mulher, não no prêmio. Decisão 9: "aconteceu para que" exige negação explícita.
 
 ## Janela de movimentos (últimas entradas não-domingo, mais recente por último)
-D73 inversão de sujeito · D74 contagem · D75 gesto antes da fala · D76 destinatário deslocado · D78 o ausente nomeado · D79 categoria contra conta · D80 a fala substituída · D81 troca de eixo · D82 escopo da pergunta · D83 paralelo incompleto
+D80 a fala substituída · D81 troca de eixo · D82 escopo da pergunta · D83 paralelo incompleto · D85 ordem interna da frase · D86 gesto antes da fala · D87 duas verdades simultâneas · D88 inversão de sujeito · D89 contagem · D90 o ausente nomeado
 
 ## Contagem de movimentos no bloco corrente
-Bloco 3 fechado (ver paradas/parada-bloco-03.md). Semana 13 é travessia do Ciclo 1 (conta para o Bloco 4 na janela, não na contagem de bloco). Bloco 4 (Sem 14-17): zerado.
+Bloco 4 (Sem 14-17): zerado. (Travessia Sem 13 fora da contagem de bloco.)
 
 ## Registros (últimas entradas)
-D78 confronto · D79 contemplação · D80 esperança · D81 consolo · D82 confronto · D83 celebração · D84 gratidão
-ALERTA: confronto acumulado 25% no Bloco 3; máximo 1 confronto por semana até voltar a ~20%.
+D85 contemplação · D86 lamento · D87 esperança · D88 consolo · D89 confronto · D90 adoração · D91 gratidão
+ALERTA: confronto acumulado acima de 20% no Bloco 3; máximo 1 confronto por semana no Bloco 4.
 
 ## Retomada nomeada
-Retomada nomeada: disponível de novo no primeiro bloco seguinte (Sem 13 travessia / Bloco 4 Sem 14).
-Costuras Sem 12: ter retomada sem citar · qua contraste direto · qui abertura pela objeção · sex verbo pendurado · sáb pergunta reaberta.
+Bloco 4: retomada nomeada disponível (uma vez, na Semana 14).
+Costuras Sem 13: ter pergunta reaberta · qua contraste direto · qui abertura pela objeção · sex retomada sem citar · sáb verbo pendurado.
 EDICAO: domingo não lista personagens da semana.
-REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 12 terça = retomada sem citar).
+REGRA PRÁTICA: com retomada nomeada gasta, ter/sex/sáb usam exatamente {retomada sem citar, verbo pendurado, pergunta reaberta}, qua contraste direto, qui abertura pela objeção. Terça não repete a forma da terça anterior (Sem 13 terça = pergunta reaberta).
 
 ## Chaves já usadas (resumo; não repetir nem parafrasear)
 D1 Lc 15:20 compaixão antes do discurso · D2 Lc 15:17 casa do pai dá tamanho à fome · D3 Lc 19:5,7,8 categoria não tem valor a pagar · D4 Jo 9:3 alternativas descartadas sem terceira · D5 Lc 15:18-19 confissão com endereço x orçamento de si · D6 Lc 10:40-42 Marta imperativo, nunca sujeito · D8 Gn 3:9,11,13 perguntas a uma pessoa sobre o ato · D9 Gn 3:10 relatório sem o verbo do ato · D10 2Sm 12:13 sujeito troca · D11 Ez 18:20 de quem é, não até onde chega · D12 Tg 4:15,17 saber e não fazer · D13 1Sm 25:17-18 criado para antes do plano · D15 Sl 32:2 bem-aventurança sobre quem o SENHOR não considera · D16 Sl 32:4a primeira 2ª pessoa dentro do peso · D17 1Jo 1:7 comparação vertical, resultado horizontal · D18 Hb 4:13-15 quem julga e intercede é o mesmo · D19 Pv 28:13 paralelo sem o verbo do êxito · D20 Gn 3:6-7 visão nova sobre si, resposta manual · D22 Lc 15:24 razão sem ato do filho · D23 Lc 15:22 ordens descem até o chão · D24 Lc 15:29-31 extrato x categoria (filho/herdeiro) · D25 Mq 7:7-9 quem pune defende a causa, "até que" · D26 Lc 15:22-23 ordens aos servos; único verbo do filho é comamos · D27 Gn 18:13-15 promessa mantida, negação substituída, sem sentença
@@ -44,6 +44,7 @@ D57 Tg 1:23-25 os dois olham; um saiu, outro persevera · D58 Tg 1:25 bendito 'n
 D64 Lc 5:2,5 redes já lavadas; 'pela tua palavra' sem informação nova · D65 Lc 5:8 'Simão Pedro' só no chão · D66 Ec 11:4-6 não saber como razão para semear · D67 Sl 37:24 'quando cai'; a mão que sustenta · D68 Lc 5:4-7 'vai' singular / 'lançai' plural; companheiros chamados · D69 Jz 4:6-9 'não te mandou?' ordem já dada; 'irei contigo'; levantando-se foi
 D71 2Rs 5:11-13 'eu dizia comigo': cena ensaiada e rios de Damasco descartados; a ordem é pequena, não difícil · D72 2Rs 5:13 'meu pai' + correção na mesma frase · D73 Zc 4:10 quem se alegra com o prumo são os olhos do SENHOR · D74 Mc 4:28 erva, espiga, grão: a erva é 'primeiro' · D75 2Rs 5:14 só gestos, sem fala; sete sem resultado intermediário · D76 2Rs 5:2-3 frase à patroa; menina pequena / carne de menino
 D78 Gn 12:1,5 destino sem nome na fala de Deus; lista do que fica aperta (terra, parentela, casa) · D79 Gn 12:4 idade como conta (75) na data da saída, não categoria · D80 Gn 11:4 x 12:2 'façamo-nos um nome' / 'engrandecerei o teu nome'; ser bênção · D81 Sl 121 garantia troca do destino para o guardião; saída antes da entrada; 'guardará tua alma' · D82 Gn 12:5 viagem inteira em meia linha; a pergunta é a saída · D83 Rt 1:16-18 'teu Deus, meu Deus' completa o 'Deus teu' de Sarepta; frase termina na sepultura; Noemi deixa de falar
+D85 Lc 14:28 'primeiro' antes do tijolo; o primeiro ato é sentar; 'tem com que completar?' · D86 Ne 2:12-16 ronda de noite (3x), sem fala, até onde o animal não passa · D87 Ne 4:6 'até metade da altura' + 'edificamos'; zombaria vem mesmo a quem contou · D88 Fp 1:6 mesmo sujeito começa e completa: Deus; obra 'em vós', não qualquer projeto · D89 Ne 2:18 levantemo-nos (Ciclo 1) / edifiquemos (Ciclo 2); 'esforçaram suas mãos' · D90 Lc 1:34-38 'como será isso?' e o nome de Isabel no meio da resposta; anjo se ausenta
 
 ## Ações já pedidas
 D1 escrever frase de como estão as coisas · D5 recortar frase e dizer a uma pessoa · D8 escrever frase de situação travada · D15 localizar no corpo · D19 dizer a Deus em voz alta uma frase · D22 escrever o preço esperado · D26 aceitar algo sem devolver · D29 ler v.16 em voz alta antes do celular · D33 15 min sentada sem produzir
@@ -54,6 +55,7 @@ D57 dizer em voz alta algo ouvido e não feito · D61 fazer a primeira parte (at
 D64 abrir 1 min arquivo/foto de projeto encerrado · D68 pedir companhia a uma pessoa para começar algo
 D71 dizer em voz alta 'Eu dizia comigo que seria assim:' · D75 fazer coisa pequena 3x (sex-dom) sem anunciar
 D78 parar na porta e dizer 'Eu saio sem saber tudo' · D82 um passo pequeno sem garantia (formulário/conversa), não um salto
+D85 sentar 3 min e perguntar o que algo começado precisa para continuar · D89 DESAFIO DE TRAVESSIA: fazer a conta e marcar horário semanal fixo por 13 semanas (retomar no domingo da Sem 26)
 
 ## Textos já usados (não repetir texto novo entre dias)
 Lc 15:11-31 · Lc 19:5-8 · Jo 9:1-4 · Lc 10:38-42 · Gn 3:1-13 · 2Sm 12:13 · Ez 18 · Tg 4:13-17 · 1Sm 25:14-19 · Sl 32:1-5 · 1Jo 1:5-9 · Hb 4:13-16 · Pv 28:13 · Mq 7:7-9 · Gn 18:9-15 · Sl 139:1-16 · Lc 10:17-20 · Is 49:1-5 · Gn 16:1-14
@@ -64,6 +66,7 @@ Tg 1:22-25 · Ez 33:30-33 · Fp 2:12-13 · 1Rs 17:8-16
 Lc 5:1-11 · Ec 11:1-6 · Sl 37:23-24 · Jz 4:4-10
 2Rs 5:1-14 · Zc 4:8-10 · Mc 4:26-29
 Gn 12:1-5 · Sl 121:1-8 · Rt 1:14-18
+Lc 14:28-30 · Ne 2:11-18 · Ne 4:1-6 · Fp 1:3-6 · Lc 1:26-38
 
 ## Reservas GUARDADAS (destino)
 - Dia 365: frase de fecho "Onde você está de verdade hoje"
@@ -84,4 +87,4 @@ Gn 12:1-5 · Sl 121:1-8 · Rt 1:14-18
 - Bloco 4 ou Sem 30: Jo 4:17-18 'disseste bem/com verdade'
 
 ## Progresso
-Semanas 1-12 concluídas (Blocos 1-3; paradas e manuscritos dos blocos 2 e 3 gerados). Próxima: Semana 13, TRAVESSIA do Ciclo 1 (Lc 14:28-30 + Ne 2:11-18 · Maria Lc 1:26-38).
+Semanas 1-13 concluídas (Ciclo 1 completo). Próxima: Semana 14, Ciclo 2 · Bloco 4 ASSUMIR.

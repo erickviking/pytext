@@ -32,7 +32,7 @@ for f in sys.argv[1:]:
             continue
         if not on or not line: continue
         bl = book_of(line)
-        if bl and not re.match(r'^\d', line): cur = bl; continue
+        if bl and re.fullmatch(r'(\d )?[^\d]+ \d+', line): cur = bl; continue
         m = re.match(r'(?:(\d+):)?(\d+) (.*)', line)
         if m and cur:
             ch = int(m.group(1)) if m.group(1) else cur[1]
